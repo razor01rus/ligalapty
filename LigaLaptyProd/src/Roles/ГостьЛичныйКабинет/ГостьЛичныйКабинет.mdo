@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6fd3682f-de68-4420-975c-a8a1d3db9e95">
+  <name>ГостьЛичныйКабинет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Гость личный кабинет</value>
+  </synonym>
+</mdclass:Role>

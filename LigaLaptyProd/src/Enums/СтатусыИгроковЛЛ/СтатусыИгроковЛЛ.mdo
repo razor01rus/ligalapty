@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5d4d9176-9deb-45d7-8152-e2e32f85e293">
+  <producedTypes>
+    <refType typeId="10409366-4039-4b46-b1bc-711253a66460" valueTypeId="d8a85430-a0f7-4a1a-b46b-2ad1b43865d2"/>
+    <listType typeId="3d29a063-9825-4cb1-9d17-dccbc75add4c" valueTypeId="ce1b32e3-618f-46b5-b68b-dbc2cddd7da8"/>
+    <managerType typeId="c2f77dbb-d03c-4eb2-a2e2-0c7c1724ac29" valueTypeId="5e3a9f71-c3fc-4437-9ff0-ab865e9ae06c"/>
+  </producedTypes>
+  <name>СтатусыИгроковЛЛ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы игроков ЛЛ</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="03c5d443-26b7-4d5d-ab7b-5b57298babbb">
+    <name>Участник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Участник</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8ef72c11-b128-433d-b8cb-aad95d62ff71">
+    <name>ЗавершилУчастие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Завершил участие</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

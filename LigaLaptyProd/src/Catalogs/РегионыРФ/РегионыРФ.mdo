@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9ffb7366-2662-4de2-b59a-ac376df25d88">
+  <producedTypes>
+    <objectType typeId="284aadf8-5118-4419-9d28-3fcae933c571" valueTypeId="83d085c7-cea6-4520-bff2-5662833a110a"/>
+    <refType typeId="692d4ba3-9849-424c-bb02-aaa94e68fd4f" valueTypeId="4a85bbe2-af96-43fc-982f-6e1db0a0db9b"/>
+    <selectionType typeId="65fa7869-aafd-4900-8ba4-c1f61bbb01a3" valueTypeId="d8ee5dab-bc4d-43ad-84d9-db12a3d03d80"/>
+    <listType typeId="b9e17036-cdc0-4287-a941-b29bd99628cd" valueTypeId="6f88be95-4a62-413f-bf9c-65aff0e09b8e"/>
+    <managerType typeId="8e50f47e-0f43-4081-8970-7ab6207d4db6" valueTypeId="a0428779-4d58-413d-8bbf-07639e1fd363"/>
+  </producedTypes>
+  <name>РегионыРФ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регионы РФ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.РегионыРФ.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.РегионыРФ.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.РегионыРФ.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Catalog.РегионыРФ.Form.ФормаВыбора</defaultChoiceForm>
+  <attributes uuid="6a4bc279-6ebe-4ea7-bec8-7e6298796173">
+    <name>КодСубъектаРФ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Код субъекта РФ</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3687809d-0672-4084-9d71-a6f28c174a71">
+    <name>ПочтовыйИндекс</name>
+    <synonym>
+      <key>ru</key>
+      <value>Почтовый индекс</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>6</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3c23deec-4e47-455e-9290-cfb70a891c24">
+    <name>Идентификатор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="816685c3-bc46-4fb9-bad6-503e080f47f3">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="e1e606c5-04b5-4292-b2fc-4b8d7856d484">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="8c4f1511-37cf-4b6e-902c-11c9c9ab22c9">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

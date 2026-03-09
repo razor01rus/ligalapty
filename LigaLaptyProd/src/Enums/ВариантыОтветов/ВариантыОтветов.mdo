@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="026c00ac-7210-4050-bfad-27a9e37cf192">
+  <producedTypes>
+    <refType typeId="8bd304a5-7fe9-4bc7-aef8-4afb675291e4" valueTypeId="f68ef6c0-b4cf-48d2-86d7-6b21a022e57d"/>
+    <listType typeId="cc88fbe8-cab0-4ec4-8b38-4489bb6f2864" valueTypeId="7acd000d-4b80-4d9a-a121-c2194f96dcf6"/>
+    <managerType typeId="a2ace015-3e5c-453c-9fc1-f20902cd6739" valueTypeId="440a6967-1193-4e6a-85c5-6a9239380bed"/>
+  </producedTypes>
+  <name>ВариантыОтветов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты ответов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="4155a7c9-e2d9-474b-a78b-ff9c5073f1c9">
+    <name>Да</name>
+    <synonym>
+      <key>ru</key>
+      <value>Да</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3d169ea3-bd9d-4206-9b42-54859c9206c9">
+    <name>Нет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Нет</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a2fbca12-9523-44dd-ae46-7231fd6125f1">
+    <name>Частично</name>
+    <synonym>
+      <key>ru</key>
+      <value>Частично</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

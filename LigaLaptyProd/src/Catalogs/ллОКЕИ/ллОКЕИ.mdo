@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="85f7a1d3-3521-417e-af95-85c0f12114af">
+  <producedTypes>
+    <objectType typeId="19519f99-12aa-4f0a-9b1a-728378e986ae" valueTypeId="c8b44831-24ab-46bf-9e66-c7850a0fa03b"/>
+    <refType typeId="34aee76c-e837-41f9-9f3e-e8a98d4dc321" valueTypeId="1078dc5f-1a4e-4691-a5b8-688180ef36ba"/>
+    <selectionType typeId="c856da57-ee6c-4ac7-b0b1-9c026a77bd5f" valueTypeId="7cf91f43-d143-4dc8-84e3-b42265e614aa"/>
+    <listType typeId="42f2e641-d62a-4c3b-ae74-e9832f170bc1" valueTypeId="3767baa8-0aed-4a22-996c-9b5707481d06"/>
+    <managerType typeId="d5512765-e980-41e8-a369-7b0d2c7d863d" valueTypeId="ac1078c3-6ef2-4732-9b46-ef558afea860"/>
+  </producedTypes>
+  <name>ллОКЕИ</name>
+  <synonym>
+    <key>ru</key>
+    <value>ОКЕИ</value>
+  </synonym>
+  <comment>Классификатор содержит Общероссийский классификатор единиц измерения (ОКЕИ)</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ллОКЕИ.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ллОКЕИ.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <synonym>
+      <key>ru</key>
+      <value>Условное обозначение</value>
+    </synonym>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <explanation>
+    <key>ru</key>
+    <value>Общероссийский классификатор единиц измерения</value>
+  </explanation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="3f1f8cca-8706-41a4-9001-f57f3ece50d1">
+      <name>Процент</name>
+      <description>%</description>
+      <code xsi:type="core:StringValue">
+        <value>744</value>
+      </code>
+    </items>
+    <items id="e4c3074c-2b89-40e1-9bcd-fe70d9173bf2">
+      <name>ГрадусЖесткости</name>
+      <description>°Ж</description>
+      <code xsi:type="core:StringValue">
+        <value>Д13      </value>
+      </code>
+    </items>
+    <items id="8bdb64b6-66ac-4431-a9d9-f66465e39e1b">
+      <name>ТысячаКубическихМетровВГод</name>
+      <description>10(3*) м[3*]/год</description>
+      <code xsi:type="core:StringValue">
+        <value>Д090</value>
+      </code>
+    </items>
+    <items id="2a07d929-18d8-4269-a4a6-0a2d4ed882a3">
+      <name>ТысячаКубическихМетров</name>
+      <description>10^3 м3</description>
+      <code xsi:type="core:StringValue">
+        <value>Д93      </value>
+      </code>
+    </items>
+    <items id="c917c318-4d44-43cd-bd7b-6ca43f75124f">
+      <name>ТысячТонн</name>
+      <description>10^3 т</description>
+      <code xsi:type="core:StringValue">
+        <value>169</value>
+      </code>
+    </items>
+    <items id="75a5a4db-4658-49f9-8257-6743a14e088e">
+      <name>МиллионТонн</name>
+      <description>10^6 т</description>
+      <code xsi:type="core:StringValue">
+        <value>172</value>
+      </code>
+    </items>
+    <items id="8efd02b4-9010-4860-a717-a1672458c90c">
+      <name>ТысячаКиловаттЧасов</name>
+      <description>1000 кВт.ч</description>
+      <code xsi:type="core:StringValue">
+        <value>246</value>
+      </code>
+    </items>
+    <items id="fd5e8dda-2639-40fc-ace3-ff4212cfb7d8">
+      <name>ГраммНаКилограмм</name>
+      <description>г/кг</description>
+      <code xsi:type="core:StringValue">
+        <value>Д09      </value>
+      </code>
+    </items>
+    <items id="3a5f5a6a-5005-4b0f-992b-469741144472">
+      <name>ГраммНаЛитр</name>
+      <description>г/л</description>
+      <code xsi:type="core:StringValue">
+        <value>Д04      </value>
+      </code>
+    </items>
+    <items id="ed461b01-056a-4c4b-8f79-8e77c405a5e7">
+      <name>ГраммВСекунду</name>
+      <description>г/с</description>
+      <code xsi:type="core:StringValue">
+        <value>Д02</value>
+      </code>
+    </items>
+    <items id="2a823caf-55ea-4776-af79-1df9d041224d">
+      <name>ГраммВСекундуНаКиловатт</name>
+      <description>г/с кВт</description>
+      <code xsi:type="core:StringValue">
+        <value>Д14      </value>
+      </code>
+    </items>
+    <items id="10371382-aff5-4b81-b25e-ca0415e7d582">
+      <name>ГраммВСекундуНаКвадратныйМетр</name>
+      <description>г/с м2</description>
+      <code xsi:type="core:StringValue">
+        <value>Д10      </value>
+      </code>
+    </items>
+    <items id="9459efba-46e5-47b2-ab8a-4de504c0c6ca">
+      <name>ГраммВЧас</name>
+      <description>г/ч</description>
+      <code xsi:type="core:StringValue">
+        <value>Д17      </value>
+      </code>
+    </items>
+    <items id="f08e29f3-07f3-423b-a83d-3e7aafb42414">
+      <name>Гектар</name>
+      <description>га</description>
+      <code xsi:type="core:StringValue">
+        <value>059</value>
+      </code>
+    </items>
+    <items id="f5548617-1e71-4055-a321-319b7b5af059">
+      <name>Гигакалория</name>
+      <description>Гкал</description>
+      <code xsi:type="core:StringValue">
+        <value>233</value>
+      </code>
+    </items>
+    <items id="7336474c-f8ab-4820-b1cf-fa674ff2358f">
+      <name>Децибел</name>
+      <description>дБ</description>
+      <code xsi:type="core:StringValue">
+        <value>Д19      </value>
+      </code>
+    </items>
+    <items id="9381cc5d-7160-4112-8aa6-b6225fd54e1b">
+      <name>ДецибелАмпер</name>
+      <description>дБА</description>
+      <code xsi:type="core:StringValue">
+        <value>Д12      </value>
+      </code>
+    </items>
+    <items id="d0478873-55ea-4937-801f-a3234f09f314">
+      <name>КилограммНаТысячуПассажирокилометров</name>
+      <description>кг/1 тыс. пасс. км</description>
+      <code xsi:type="core:StringValue">
+        <value>Д06      </value>
+      </code>
+    </items>
+    <items id="db416d5b-575d-4639-810f-f4fa9ddf6c21">
+      <name>КилограммНаТысячуТоннокилометровБрутто</name>
+      <description>кг/1 тыс. ткм брутто</description>
+      <code xsi:type="core:StringValue">
+        <value>Д05      </value>
+      </code>
+    </items>
+    <items id="4401665a-624d-4326-8420-8a7871d49f6a">
+      <name>КилограммНаТонну</name>
+      <description>кг/т</description>
+      <code xsi:type="core:StringValue">
+        <value>Д58</value>
+      </code>
+    </items>
+    <items id="3e7fb6a9-02b1-41ca-9d38-77a51233a730">
+      <name>КилограммНаТысКубМ</name>
+      <description>кг/тыс.м3</description>
+      <code xsi:type="core:StringValue">
+        <value>Д59      </value>
+      </code>
+    </items>
+    <items id="31e8feb6-2673-4cd0-a23d-1274afb5f80c">
+      <name>КилограммВЧас</name>
+      <description>кг/ч</description>
+      <code xsi:type="core:StringValue">
+        <value>Д07      </value>
+      </code>
+    </items>
+    <items id="1cc95754-c2dd-4f8e-800e-37847b0e05a2">
+      <name>Километр</name>
+      <description>км</description>
+      <code xsi:type="core:StringValue">
+        <value>008</value>
+      </code>
+    </items>
+    <items id="de7c7740-1aab-4d96-b153-6995415bfddf">
+      <name>КвадратныйКилометр</name>
+      <description>км2</description>
+      <code xsi:type="core:StringValue">
+        <value>061</value>
+      </code>
+    </items>
+    <items id="6af332e2-1dd8-4c70-8a2d-880b4779e80c">
+      <name>МетрКубический</name>
+      <description>м[3*]</description>
+      <code xsi:type="core:StringValue">
+        <value>113</value>
+      </code>
+    </items>
+    <items id="c7f2d34c-72e1-4dc5-9326-37cc96cba371">
+      <name>МетрВГод</name>
+      <description>м/год</description>
+      <code xsi:type="core:StringValue">
+        <value>Д16      </value>
+      </code>
+    </items>
+    <items id="1b07a8b4-c92b-47d4-89b9-472f46803dd2">
+      <name>МиллиграммНаКубическийДециметр</name>
+      <description>мг/дм3</description>
+      <code xsi:type="core:StringValue">
+        <value>Д03</value>
+      </code>
+    </items>
+    <items id="e138d74b-2cf3-4f3e-85ec-2663840feb88">
+      <name>МиллиграммНаКилограмм</name>
+      <description>мг/кг</description>
+      <code xsi:type="core:StringValue">
+        <value>Д08      </value>
+      </code>
+    </items>
+    <items id="99dbe351-ae48-4bbd-b68a-c1d0fdbc513a">
+      <name>МиллиграммНаКубическийМетр</name>
+      <description>мг/м3</description>
+      <code xsi:type="core:StringValue">
+        <value>Д01</value>
+      </code>
+    </items>
+    <items id="58578daf-e1b4-4bcf-b73d-662cc09fc21f">
+      <name>МиллиграммНаКвадратныйСантиметр</name>
+      <description>мг/см2</description>
+      <code xsi:type="core:StringValue">
+        <value>Д18      </value>
+      </code>
+    </items>
+    <items id="677574ee-20ea-42bb-95e2-f456ae3390be">
+      <name>МегаДжоульНаКилограмм</name>
+      <description>МДж/кг</description>
+      <code xsi:type="core:StringValue">
+        <value>Д80      </value>
+      </code>
+    </items>
+    <items id="2079fef7-f6c1-4654-9d1d-b1e89770eec7">
+      <name>МегаДжоульНаКубическийМетр</name>
+      <description>МДж/м3</description>
+      <code xsi:type="core:StringValue">
+        <value>Д81      </value>
+      </code>
+    </items>
+    <items id="29e0e23b-a053-467b-9402-fab6d0657999">
+      <name>Месяц</name>
+      <description>мес</description>
+      <code xsi:type="core:StringValue">
+        <value>362</value>
+      </code>
+    </items>
+    <items id="f8040223-7154-4484-a2a6-62036c205262">
+      <name>СантиметрВГод</name>
+      <description>см/год</description>
+      <code xsi:type="core:StringValue">
+        <value>Д15      </value>
+      </code>
+    </items>
+    <items id="c7584691-d1fc-4309-8eb7-fa14d1806f10">
+      <name>Сутки</name>
+      <description>сут (дн)</description>
+      <code xsi:type="core:StringValue">
+        <value>359</value>
+      </code>
+    </items>
+    <items id="67bf526d-4e98-44d5-8ac5-8a9e0328fe6e">
+      <name>Тонна</name>
+      <description>т</description>
+      <code xsi:type="core:StringValue">
+        <value>168</value>
+      </code>
+    </items>
+    <items id="b00a0efc-c20c-498b-934f-9d3b47270fe2">
+      <name>ТоннУсловногоТоплива</name>
+      <description>т усл. топл</description>
+      <code xsi:type="core:StringValue">
+        <value>Д92      </value>
+      </code>
+    </items>
+    <items id="833af65a-91fe-4c0f-a80a-f8861e3e4e30">
+      <name>ТоннВГод</name>
+      <description>т/год</description>
+      <code xsi:type="core:StringValue">
+        <value>Д28</value>
+      </code>
+    </items>
+    <items id="fd1e5d61-468b-401b-bfca-f96bab57f08e">
+      <name>ТоннНаТонну</name>
+      <description>т/т</description>
+      <code xsi:type="core:StringValue">
+        <value>Д78      </value>
+      </code>
+    </items>
+    <items id="875f046a-5857-41a3-b8f5-354af735ea21">
+      <name>ТоннНаТысячуКубическихМетров</name>
+      <description>т/тыс. м3</description>
+      <code xsi:type="core:StringValue">
+        <value>Д79      </value>
+      </code>
+    </items>
+    <items id="80d460f2-2dd1-45a8-a08e-d18f5d42eaf1">
+      <name>Тераджоуль</name>
+      <description>ТДж</description>
+      <code xsi:type="core:StringValue">
+        <value>Д77</value>
+      </code>
+    </items>
+    <items id="7e2c8e4f-1655-440d-ac2b-a59c8abd28f3">
+      <name>ТоннНаСкважину</name>
+      <description>тонн/скв</description>
+      <code xsi:type="core:StringValue">
+        <value>Д11      </value>
+      </code>
+    </items>
+    <items id="3e56d2d7-b26a-4690-9f8b-590a491ba28f">
+      <name>ТоннСНаТонну</name>
+      <description>тС/т</description>
+      <code xsi:type="core:StringValue">
+        <value>Д86     </value>
+      </code>
+    </items>
+    <items id="c0d8450b-413f-45c4-9d8d-ebb4d1dca4b5">
+      <name>ТоннСТУТ</name>
+      <description>тС/т.у.т.</description>
+      <code xsi:type="core:StringValue">
+        <value>Д87      </value>
+      </code>
+    </items>
+    <items id="179cde4d-3e84-4e74-8772-08b6c896553c">
+      <name>ТоннСНаТераДжоуль</name>
+      <description>тС/ТДж</description>
+      <code xsi:type="core:StringValue">
+        <value>Д89      </value>
+      </code>
+    </items>
+    <items id="2754aec6-32d8-4ff6-ab19-c2d1c5111885">
+      <name>ТоннСНаТысячуКубическихМетров</name>
+      <description>тС/тыс.м³</description>
+      <code xsi:type="core:StringValue">
+        <value>Д88      </value>
+      </code>
+    </items>
+    <items id="546aea12-f73c-4ebc-ab27-d6757f12c923">
+      <name>ТоннСН4НаТонну</name>
+      <description>тСH₄/т</description>
+      <code xsi:type="core:StringValue">
+        <value>Д90      </value>
+      </code>
+    </items>
+    <items id="3e63a078-0490-43b1-bbc3-b3cbce3ad34f">
+      <name>ТоннСН4НаТысячуКубическихМетров</name>
+      <description>тСH₄/тыс.м³</description>
+      <code xsi:type="core:StringValue">
+        <value>Д91      </value>
+      </code>
+    </items>
+    <items id="6c7fe45f-3c60-4651-aa84-6fac86d96627">
+      <name>ТоннСО2т</name>
+      <description>тСО₂/т</description>
+      <code xsi:type="core:StringValue">
+        <value>Д83      </value>
+      </code>
+    </items>
+    <items id="dc40333e-baac-4de1-98f1-d50b5f30a069">
+      <name>ТоннСО2тут</name>
+      <description>тСО₂/т.у.т.</description>
+      <code xsi:type="core:StringValue">
+        <value>Д82</value>
+      </code>
+    </items>
+    <items id="d44bc8a0-ab76-43ec-8ee7-80778edaf2da">
+      <name>ТоннСО2НаТераДжоуль</name>
+      <description>тСО₂/ТДж</description>
+      <code xsi:type="core:StringValue">
+        <value>Д85      </value>
+      </code>
+    </items>
+    <items id="16449bf3-0015-4bb6-a783-31979936c925">
+      <name>ТоннСО2НаТысячуКубическихМетров</name>
+      <description>тСО₂/тыс.м³</description>
+      <code xsi:type="core:StringValue">
+        <value>Д84      </value>
+      </code>
+    </items>
+    <items id="4d00e7a5-6bf2-4077-8f7b-eafb51c42b06">
+      <name>ТысячаТоннВГод</name>
+      <description>тыс.тонн/год</description>
+      <code xsi:type="core:StringValue">
+        <value>538   </value>
+      </code>
+    </items>
+    <items id="69b46f4e-c709-4c3f-a94f-9b93d396172c">
+      <name>Час</name>
+      <description>ч</description>
+      <code xsi:type="core:StringValue">
+        <value>356</value>
+      </code>
+    </items>
+    <items id="c6549153-b552-4cb4-a5b5-e53004dc4f2b">
+      <name>ТераДжоульНаМлнКубическихМетров</name>
+      <description>ТДж/млн.м3</description>
+      <code xsi:type="core:StringValue">
+        <value>Д94</value>
+      </code>
+    </items>
+    <items id="3ffc1f9e-bd1b-446f-b84e-03a0c553b5ff">
+      <name>ТоннN2От</name>
+      <description>тN₂О/т</description>
+      <code xsi:type="core:StringValue">
+        <value>Д95</value>
+      </code>
+    </items>
+    <items id="61dea7e9-aeaa-445d-92f9-8d487d1d7ef0">
+      <name>ТоннN2ОНаТысячуКубическихМетров</name>
+      <description>тN₂О/тыс.м³</description>
+      <code xsi:type="core:StringValue">
+        <value>Д96</value>
+      </code>
+    </items>
+    <items id="537785c6-bed0-4d11-9526-0f0065c73c0a">
+      <name>Отсутствует</name>
+      <description>Отсутствует</description>
+      <code xsi:type="core:StringValue">
+        <value>Д00</value>
+      </code>
+    </items>
+    <items id="27b80468-d9a6-4f9f-9dd3-e1fe8d387e47">
+      <name>МетрКубическийВЧас</name>
+      <description>м3/ч</description>
+      <code xsi:type="core:StringValue">
+        <value>Д97</value>
+      </code>
+    </items>
+    <items id="22327c3e-b40e-4978-b3d9-7ca9872148eb">
+      <name>МикрограммНаТонну</name>
+      <description>мкг/т</description>
+      <code xsi:type="core:StringValue">
+        <value>Д98</value>
+      </code>
+    </items>
+    <items id="95b1cb41-e1c8-4291-9b33-bedccf8b2bca">
+      <name>МикрограммНаКубическийМетр</name>
+      <description>мкг/м3</description>
+      <code xsi:type="core:StringValue">
+        <value>Д99</value>
+      </code>
+    </items>
+    <items id="6ea81a42-dfd6-4370-803e-a45d6f5b3a29">
+      <name>МикрограммНаТоннуЖивойМассы</name>
+      <description>мкг/(с * 1 т ж.м.)</description>
+      <code xsi:type="core:StringValue">
+        <value>Д100</value>
+      </code>
+    </items>
+    <items id="4fea3ae3-ac77-4e73-86bb-a120e9b72170">
+      <name>КоллонийНаТоннуЖивойМассы</name>
+      <description>кл./(с * 1 т ж.м.)</description>
+      <code xsi:type="core:StringValue">
+        <value>Д101</value>
+      </code>
+    </items>
+    <items id="451955da-78ad-4bca-8084-aa5ef6ef35bd">
+      <name>МикрозивертВЧас</name>
+      <description>мкЗв/ч</description>
+      <code xsi:type="core:StringValue">
+        <value>2353</value>
+      </code>
+    </items>
+    <items id="c2a9303a-90cf-41ca-a13f-5db2e0c25892">
+      <name>БеккерельНаКубическийДециметр</name>
+      <description>Бк/дм3</description>
+      <code xsi:type="core:StringValue">
+        <value>Д120</value>
+      </code>
+    </items>
+    <items id="7f72c1df-ef76-42d5-89f8-a57e338d72f0">
+      <name>Литр</name>
+      <description>Литр</description>
+      <code xsi:type="core:StringValue">
+        <value>112</value>
+      </code>
+    </items>
+  </predefined>
+  <predefinedDataUpdate>DontAutoUpdate</predefinedDataUpdate>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="fed87074-0067-40bd-8f1e-a5c02489ec10">
+    <name>МеждународноеСокращение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Международное сокращение</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>8</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f53beeaa-7332-40e5-9522-f5537fa31bf2">
+    <name>НаименованиеПолное</name>
+    <synonym>
+      <key>ru</key>
+      <value>Полное наименование</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="edd425b0-78b0-41b8-875b-ff5949a2a078">
+  <name>Telegram_ПолучениеСообщений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Telegram получение сообщений</value>
+  </synonym>
+  <methodName>CommonModule.Telegram_Сервер.ПрочитатьСообщенияПользователя</methodName>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

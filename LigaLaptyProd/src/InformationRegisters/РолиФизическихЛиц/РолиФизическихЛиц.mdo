@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d38574ef-8c6f-42b0-90c8-ac023b4283de">
+  <producedTypes>
+    <selectionType typeId="00448f89-792a-42a6-bb70-66cb13ab2315" valueTypeId="252490cc-a46c-4e0e-b051-9d303a03d234"/>
+    <listType typeId="8f6a5788-df65-467b-987e-a27d3c15ed4a" valueTypeId="120e4669-2716-4a9e-b813-a7858e930efb"/>
+    <managerType typeId="768aa05f-eb1a-4429-a229-4ef28ed2cdd7" valueTypeId="5cfab7d9-9399-46ca-a76b-0ce74f3beebe"/>
+    <recordSetType typeId="2c44fc54-ba1b-4a5b-af63-62f2e9ba6f67" valueTypeId="6df582b0-45a5-485a-ad47-4f2cb7839900"/>
+    <recordKeyType typeId="caabf7b3-151a-451e-962a-5ed7be1efdc9" valueTypeId="b5ab36a0-e1ef-404b-83c1-d6eb2a177a04"/>
+    <recordType typeId="66a85be5-3309-4368-b9c6-8c1fe307bca2" valueTypeId="feeadfa2-3fea-4f7d-9393-d0c48ec2a466"/>
+    <recordManagerType typeId="7dcefda6-a583-4cb3-8cf4-d880e01ba99a" valueTypeId="2c55c6ba-0900-4a1c-87cf-174ca5c19551"/>
+  </producedTypes>
+  <name>РолиФизическихЛиц</name>
+  <synonym>
+    <key>ru</key>
+    <value>Роли физических лиц</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="a6cae104-4dfa-4f43-8a43-d2f0dad04cc8">
+    <name>Доступность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Доступность</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="f85e417b-d06a-4612-a7b3-f5cdc53880be">
+    <name>УчастникЛЛ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Участник ЛЛ</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="e7cf4593-6fd1-432b-9280-083fc5a9a708">
+    <name>РольУчастника</name>
+    <synonym>
+      <key>ru</key>
+      <value>Роль участника</value>
+    </synonym>
+    <type>
+      <types>EnumRef.РолиУчастниковЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="63002cc4-f7fb-4b5c-99ed-c402248bf38a">
+    <name>ФормаПодбораРолейУчастника</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма подбора ролей участника</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

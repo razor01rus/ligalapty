@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:WebService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="78220841-9e10-4225-b262-dd7844afcc2b">
+  <name>MobileAppExchange</name>
+  <synonym>
+    <key>ru</key>
+    <value>Mobile app exchange</value>
+  </synonym>
+  <namespace>http://www.1c-prombez.ru/mobileapp</namespace>
+  <descriptorFileName>MobileAppExchange.1cws</descriptorFileName>
+  <sessionMaxAge>20</sessionMaxAge>
+  <operations uuid="55b8dffd-b0ce-4943-af89-0dedcbbcad9f">
+    <name>GetData</name>
+    <synonym>
+      <key>ru</key>
+      <value>Get data</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>string</name>
+      <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+    </xdtoReturningValueType>
+    <procedureName>GetData</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+    <parameters uuid="4bcd2434-7d03-4f7d-91b1-4333fb15daad">
+      <name>Code</name>
+      <synonym>
+        <key>ru</key>
+        <value>Code</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+    <parameters uuid="0fd061c4-3ac2-4171-b231-98d5468c6135">
+      <name>Full</name>
+      <synonym>
+        <key>ru</key>
+        <value>Full</value>
+      </synonym>
+      <xdtoValueType>
+        <name>boolean</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+    <parameters uuid="0fe248a0-605b-438b-8060-8421a471c554">
+      <name>Configuration</name>
+      <synonym>
+        <key>ru</key>
+        <value>Configuration</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+  </operations>
+  <operations uuid="5c723afa-13c2-4b73-8f72-fdd4f2778243">
+    <name>SetData</name>
+    <synonym>
+      <key>ru</key>
+      <value>Set data</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>string</name>
+      <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+    </xdtoReturningValueType>
+    <procedureName>SetData</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+    <parameters uuid="b325061d-743e-4ccf-87af-455185ea4f1d">
+      <name>Data</name>
+      <synonym>
+        <key>ru</key>
+        <value>Data</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+  </operations>
+  <operations uuid="e5357918-b762-4087-b2e5-4cd5ec91e536">
+    <name>UserAuth</name>
+    <synonym>
+      <key>ru</key>
+      <value>User auth</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>string</name>
+      <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+    </xdtoReturningValueType>
+    <procedureName>UserAuth</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+    <parameters uuid="dbe11c78-d2d9-4f6f-bf1f-39422c1bcd77">
+      <name>AuthData</name>
+      <synonym>
+        <key>ru</key>
+        <value>Auth data</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+  </operations>
+  <operations uuid="4b5845c7-b382-488c-b5df-52d946a5d01a">
+    <name>SetAttachedFiles</name>
+    <synonym>
+      <key>ru</key>
+      <value>Set attached files</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>string</name>
+      <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+    </xdtoReturningValueType>
+    <procedureName>SetAttachedFiles</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+    <parameters uuid="c19cfc81-baed-45ca-b350-137d5d82b489">
+      <name>Data</name>
+      <synonym>
+        <key>ru</key>
+        <value>Data</value>
+      </synonym>
+      <xdtoValueType>
+        <name>base64Binary</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+    <parameters uuid="a710aa7a-5456-46f7-9246-d6a1eb4b3110">
+      <name>GUID_file</name>
+      <synonym>
+        <key>ru</key>
+        <value>GUID file</value>
+      </synonym>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+    <parameters uuid="d2b435eb-7d94-4faf-b669-3784622a0d64">
+      <name>NumberSet</name>
+      <synonym>
+        <key>ru</key>
+        <value>Number set</value>
+      </synonym>
+      <xdtoValueType>
+        <name>integer</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+  </operations>
+</mdclass:WebService>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="34a63579-3297-4d87-8f94-f115f66272c5">
+  <producedTypes>
+    <objectType typeId="40f10f55-c7f9-4c63-957b-98872d9be231" valueTypeId="7d939d73-c883-47d9-81cc-14853512e2fb"/>
+    <managerType typeId="b351c133-5b16-4e29-858a-07739942c031" valueTypeId="d6f85a02-8a49-4b42-a0d2-e311469e3bb4"/>
+  </producedTypes>
+  <name>УчетСтатистикиИгроков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет статистики игроков</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.УчетСтатистикиИгроков.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="04d3cde7-4691-4c80-b05d-2fed35383127">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

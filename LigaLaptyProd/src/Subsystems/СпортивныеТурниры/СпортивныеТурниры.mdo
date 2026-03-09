@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d176af8d-e2c7-4514-a350-c24f9ea05dd7">
+  <name>СпортивныеТурниры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Спортивные турниры</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.СпортивныеТурниры</picture>
+  </picture>
+  <content>Catalog.СпортивныеТурниры</content>
+  <content>Catalog.КомандыЛЛ</content>
+  <content>Document.ЗаявкаНаУчастиеВТурнирах</content>
+  <content>Enum.удалитьГруппыЛЛ</content>
+  <content>Enum.ВидыДокументовЗаявкиНаУчастие</content>
+  <content>Document.ЗаявкаКомандыНаИгру</content>
+  <content>Document.ИграЛЛ</content>
+  <content>InformationRegister.ЗаявкиКомандНаУчастиеВИграх</content>
+  <content>InformationRegister.ЗаявкиКомандНаУчастиеВТурнирах</content>
+  <content>Document.УчетСтатистикиЗаИгру</content>
+  <content>InformationRegister.УчетСтатистикиЗаИгру</content>
+  <content>DataProcessor.РасписаниеИгрСоревнований</content>
+  <content>DataProcessor.ТурнирнаяТаблицаСоревнований</content>
+  <content>AccumulationRegister.РезультатыИгрЛЛПоТурам</content>
+  <content>InformationRegister.СудьиНаИгре</content>
+  <content>Enum.РазрядЗвание</content>
+  <content>InformationRegister.Игры</content>
+  <content>CommonModule.ОбщегоНазначенияЛигаЛапты</content>
+  <content>ScheduledJob.СозданиеЗаявокНаИгры</content>
+  <content>DataProcessor.ЗаполнениеЗаявокНаИгру</content>
+  <content>Report.СтатистикаКоманд</content>
+  <content>Report.УчетСтатистикиИгроков</content>
+  <content>Catalog.СхемыТурнира</content>
+  <content>Role.ПросмотрОтчетыПоПодписке</content>
+  <content>Document.ЗаявкаНаАккредитацию</content>
+  <content>Catalog.РегионыРФ</content>
+  <content>Catalog.Категории</content>
+  <content>InformationRegister.КатегорииКоманд</content>
+  <content>InformationRegister.ИсторияИзмененияКоманд</content>
+  <content>CommonPicture.НеобходимоеКоличество</content>
+  <content>InformationRegister.ЧекЛист</content>
+  <content>Report.ПроверкаАктивнойПодписки</content>
+</mdclass:Subsystem>

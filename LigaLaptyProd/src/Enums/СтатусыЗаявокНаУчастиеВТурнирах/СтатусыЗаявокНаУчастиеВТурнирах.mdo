@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a1ebcb8e-ec6f-467f-a989-d3e33582e402">
+  <producedTypes>
+    <refType typeId="3eb3dd66-5ea4-4979-a8fe-c3181f7a31f6" valueTypeId="61f42aaa-b3f2-4161-abe7-13ef4b972163"/>
+    <listType typeId="843b5d2c-7208-4549-83b7-70d923eb6527" valueTypeId="f31baa89-82bf-4e77-97e1-620f3f7338de"/>
+    <managerType typeId="ce7dae07-dae9-488b-ab4f-f8d85d094b91" valueTypeId="c2535e95-49b1-45e6-bb35-add062056bed"/>
+  </producedTypes>
+  <name>СтатусыЗаявокНаУчастиеВТурнирах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы заявок на участие в турнирах</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="bc1a5189-4a26-4c57-9e65-8e47d0f92194">
+    <name>Новая</name>
+    <synonym>
+      <key>ru</key>
+      <value>Новая</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1b4649c0-db54-4b7a-bdb6-4e765f5bf402">
+    <name>Подготовлена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подготовлена</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c44847ef-f85e-4f5c-b5af-77cca95a7477">
+    <name>Утверждена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Утверждена</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="48e7228c-334c-4172-acbd-049e808a0bd8">
+  <name>ллЦифроваяПодготовка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цифровая подготовка</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.ллТренировкиИУпражнения</content>
+  <content>InformationRegister.ллНормативыУпражнений</content>
+  <content>Catalog.ллОКЕИ</content>
+  <content>InformationRegister.ллАнтропометрия</content>
+  <content>Document.ллФактическоеВыполнениеУпражненийТренировок</content>
+  <content>InformationRegister.ллФактическоеВыполнениеУпражненийТренировок</content>
+  <content>Report.ллОтчетПоУпражнениямКоманды</content>
+  <content>Report.ллОбщиеСведенияОКоманде</content>
+  <content>Report.ллОтчетПоИндивидуальнойФизическойПодготовке</content>
+</mdclass:Subsystem>

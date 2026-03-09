@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3e16d883-8250-4051-a747-4a8c3607c4a1">
+  <producedTypes>
+    <selectionType typeId="1e336666-da14-4bab-a6ec-a3a5b1742388" valueTypeId="870e39ee-13b5-4237-9957-b538a85f34b6"/>
+    <listType typeId="f0296e99-6d53-4eda-81d8-b9171653d067" valueTypeId="23476d0a-3360-4148-bf2b-0562809fd76c"/>
+    <managerType typeId="9c3c73df-8340-4ef3-b9a3-0f4a41457517" valueTypeId="13f4cda7-3ebe-423a-ba87-8ce3b01b7a1d"/>
+    <recordSetType typeId="a411929d-de93-4dcf-a31d-a1062a06ddc7" valueTypeId="6703ecfb-5930-4e06-bb29-e15ba28bc21a"/>
+    <recordKeyType typeId="63b1ad27-5fbf-4492-b16f-539f11b33bcc" valueTypeId="37962dac-94ef-4f75-8f69-3f920cdbc3be"/>
+    <recordType typeId="000ff628-0c3a-45a1-93d4-edb6bb1c6951" valueTypeId="6408a5d3-fc08-4f2c-b9bc-c365f28da283"/>
+    <recordManagerType typeId="c9ca77cd-8f32-4c8c-a87e-4e70957274e8" valueTypeId="371c6020-a496-43c3-8bd7-e99f6d961e21"/>
+  </producedTypes>
+  <name>ИсторияИзмененияКоманд</name>
+  <synonym>
+    <key>ru</key>
+    <value>История изменения команд</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.ИсторияИзмененияКоманд.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ИсторияИзмененияКоманд.Form.ФормаСписка</defaultListForm>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="a36c7606-4714-419d-b6a0-3a3dd610c0d6">
+    <name>ДомашняяАрена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Домашняя арена</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="fae8c7c8-9f96-4c72-9208-edf91397b00e">
+    <name>КапитанКоманды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Капитан команды</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="eb072ee6-23ee-4b9d-9bb8-64a5212007c1">
+    <name>Код</name>
+    <synonym>
+      <key>ru</key>
+      <value>Код</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="6e89881a-c22c-490d-ac0c-d31f4a03cad8">
+    <name>НазваниеКоманды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Название команды</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="1461d6c3-fdb0-4159-9426-494d688f8f8f">
+    <name>Наименование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наименование</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="232cd90a-14a5-4c09-b049-d98255022387">
+    <name>НаселенныйПункт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Населенный пункт</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="29b77dde-9708-4c30-b54a-f945d56af6aa">
+    <name>ПредставительКоманды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представитель команды</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="6a46ae16-3554-480d-93d3-3d741547b4e9">
+    <name>ТренерКоманды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тренер команды</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="e0e9af32-2138-44ff-9696-41f64046fc4a">
+    <name>ФайлКартинки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл картинки</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Picture file</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыЛЛПрисоединенныеФайлы</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Ссылка на файл фото клиента</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Link на file aphoto client</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="75b20ad4-b08f-4e3b-8ae6-cf323768f625">
+    <name>Команда</name>
+    <synonym>
+      <key>ru</key>
+      <value>Команда</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="4febabe0-fb6c-4c76-9e11-1a7cb0d7405a">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="1d091402-c480-4739-8440-5d8899df8f8b">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

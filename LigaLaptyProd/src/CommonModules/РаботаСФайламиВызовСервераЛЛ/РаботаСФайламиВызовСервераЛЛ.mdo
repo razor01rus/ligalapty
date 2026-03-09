@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="25fc6770-2109-411c-b5ee-7d2c804dda24">
+  <name>РаботаСФайламиВызовСервераЛЛ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с файлами вызов сервера ЛЛ</value>
+  </synonym>
+  <synonym>
+    <key>en</key>
+    <value>Work with files server call fitness</value>
+  </synonym>
+  <comment>Функции для работы со справочником Файлы</comment>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="93e8ce16-8c95-4a94-9f48-6e0542363505">
+  <name>ЧтениеПросмотрВсеОбъекты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение просмотр все объекты</value>
+  </synonym>
+</mdclass:Role>

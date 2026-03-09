@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="75ed2d8f-c0d8-4c64-a250-492e2f42d15e">
+  <producedTypes>
+    <objectType typeId="004aaf1b-22e1-42ff-95e8-0803ebfe7fbc" valueTypeId="e8e6fe6c-d00e-4dec-97a9-d8adbacee964"/>
+    <managerType typeId="8a6cd454-fbab-48b2-91dd-85398924b82c" valueTypeId="de06a161-5d63-4452-ac15-9d74ecc3ef28"/>
+  </producedTypes>
+  <name>ллОтчетПоУпражнениямКоманды</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчет по упражнениям команды</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ллОтчетПоУпражнениямКоманды.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="58727730-7d9e-4e48-a227-6cb4e9db2882">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

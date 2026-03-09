@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="372d9f0f-75a3-4968-85f2-8fea8a7aac4e">
+  <producedTypes>
+    <refType typeId="311b1861-8958-4df3-a288-60f89392357d" valueTypeId="444e52de-8115-482b-bd3a-fb1df5277935"/>
+    <listType typeId="189c0dc3-a075-4765-8c41-e0133bc2fced" valueTypeId="a279272d-d93d-400b-9ed6-a2f5d1941a1c"/>
+    <managerType typeId="57690ece-6d9f-4901-bbab-9e538b84d387" valueTypeId="03663bda-5f8f-40bd-a5d2-3598fb2efe89"/>
+  </producedTypes>
+  <name>ЮрФизЛицо</name>
+  <synonym>
+    <key>ru</key>
+    <value>Юр физ лицо</value>
+  </synonym>
+  <synonym>
+    <key>en</key>
+    <value>Legal private person</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="1352a121-c139-490b-a0bf-3bb8682e6d6c">
+    <name>ФизЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Физ. лицо</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Private person</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a532cb54-1869-46f7-87c4-4a6909c5ee5b">
+    <name>ЮрЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Юр. лицо</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Legal person</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

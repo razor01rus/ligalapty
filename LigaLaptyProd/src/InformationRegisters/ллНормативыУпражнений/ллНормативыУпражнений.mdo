@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b467919c-0ff6-477c-b013-5f83b3515642">
+  <producedTypes>
+    <selectionType typeId="19c05587-1d84-4691-802b-7b8ee5138d27" valueTypeId="f34f937d-c872-4ee1-aa98-b7556b166cc0"/>
+    <listType typeId="6b456fa8-d925-4c27-9414-e95825036767" valueTypeId="e2d4bb7d-9e4b-48b3-a212-1b4750ea6cee"/>
+    <managerType typeId="8acc2bbf-7aa9-4eaa-9407-c4aab92e01b3" valueTypeId="ff80daa8-8c41-4a66-9ad4-03c7b347501b"/>
+    <recordSetType typeId="0c76c93a-fa36-4eed-b638-93293735b1b7" valueTypeId="835972b6-92b3-486a-80ff-f381a11a88a1"/>
+    <recordKeyType typeId="3adfacfe-fdf2-4c05-8808-758c29cab71c" valueTypeId="cd065c12-1f89-4b14-8766-eda11054dd8f"/>
+    <recordType typeId="a9524467-d6db-4b8b-b620-8f8b76d14667" valueTypeId="bb319fad-ea35-40f6-a980-50c4d72f51f1"/>
+    <recordManagerType typeId="e3617e33-a3bd-49ab-b5e0-c94efe8e7015" valueTypeId="fb95d288-ebb9-4038-b2e1-9d9118030cb7"/>
+  </producedTypes>
+  <name>ллНормативыУпражнений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Нормативы упражнений</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="1978657b-1e2d-4526-8e19-75854f8a420e">
+    <name>Показатель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Показатель</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>4</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="51c51fdf-25c0-40a0-acdf-e0ef4c30a483">
+    <name>ЕдиницаИзмерения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Единица измерения</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ллОКЕИ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="6c8fbc8e-132f-48a7-a79e-322e002935cd">
+    <name>ТренировкаУпражнение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тренировка/упражнение</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ллТренировкиИУпражнения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

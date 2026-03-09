@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ba14f64d-2fb4-463e-b5a0-0e2fd8ec7883">
+  <producedTypes>
+    <objectType typeId="cdee5c30-f993-4c84-b628-df30067dc351" valueTypeId="3bbaee24-8d75-4ace-ae9f-2af1171c634c"/>
+    <managerType typeId="b55bac55-7347-4538-8136-4c6afbad3f44" valueTypeId="4e60df89-5014-4d69-b30d-28be412f9520"/>
+  </producedTypes>
+  <name>АктуализацияЧленстваВАссоциации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Актуализация членства в ассоциации</value>
+  </synonym>
+  <commands uuid="c97cc75d-c261-4593-8a65-9eeb794fbe24">
+    <name>АктуализироватьЧленствоВАссоциации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Актуализировать членство в ассоциации</value>
+    </synonym>
+    <group>FormCommandBarImportant</group>
+    <commandParameterType>
+      <types>DocumentRef.ЗаявкаВАссоциацию</types>
+    </commandParameterType>
+    <parameterUseMode>Multiple</parameterUseMode>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>

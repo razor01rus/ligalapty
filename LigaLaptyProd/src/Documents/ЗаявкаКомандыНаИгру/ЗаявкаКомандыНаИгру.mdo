@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bfe6e706-8cc4-4f6c-a7a8-518ae7a5b7b4">
+  <producedTypes>
+    <objectType typeId="98035424-adcb-43ae-a1d8-94c9148f3265" valueTypeId="b90df0b4-bf20-44f2-aacc-ff6603fe1ba5"/>
+    <refType typeId="d4f283f5-0111-413d-939b-28a963e457ff" valueTypeId="687a3a39-02a4-4c30-8c0e-94cacc11b8f3"/>
+    <selectionType typeId="08e4aa42-1f16-45cb-bfbd-62fa5128f69a" valueTypeId="3e3dc9ef-0321-450d-9e92-351390f7a6eb"/>
+    <listType typeId="a6286808-f245-43b2-904d-a7ada2d99970" valueTypeId="f4561290-f506-47a0-b2ae-e4d5b7058960"/>
+    <managerType typeId="6229cbce-08e6-4b26-b800-65b0ebed541e" valueTypeId="0ad96f5b-3717-4dcb-98a0-3e7d797130d0"/>
+  </producedTypes>
+  <name>ЗаявкаКомандыНаИгру</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заявка команды на игру</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ЗаявкаКомандыНаИгру.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ЗаявкаКомандыНаИгру.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.ЗаявкаКомандыНаИгру.Form.ФормаСписка</defaultListForm>
+  <registerRecords>InformationRegister.ЗаявкиКомандНаУчастиеВИграх</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="14b1410a-e23b-4729-9a33-2b7dd489a092">
+    <name>СпортивныйТурнир</name>
+    <synonym>
+      <key>ru</key>
+      <value>Спортивный турнир</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СпортивныеТурниры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="caab08b2-ac4c-4769-9bb1-1d5053852a80">
+    <name>КомандаЛЛ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Команда ЛЛ</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="17e55e95-b1f0-4091-82a6-4a5e4fdabbef">
+    <name>ИграЛЛ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Игра ЛЛ</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ИграЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="4579e21a-bf17-4783-8fb5-b197bc0d130c">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="a338b193-857e-4e94-b8f2-1779a9476714">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="41a0c755-7b2c-4829-86a5-a82a7b89ab08">
+    <producedTypes>
+      <objectType typeId="ddd17186-3a12-482e-ac3d-3d8cf56abb1a" valueTypeId="33c7b5a0-a74b-4fb5-9927-40dca33b9aba"/>
+      <rowType typeId="8f68c874-6846-4106-a090-23ae8df3727e" valueTypeId="c65bd391-0c6f-4207-b067-ddefe563470d"/>
+    </producedTypes>
+    <name>Игроки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Игроки</value>
+    </synonym>
+    <attributes uuid="ba8faca5-6b65-497b-ad2d-a2fb50739f78">
+      <name>Игрок</name>
+      <synonym>
+        <key>ru</key>
+        <value>Игрок</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ФизическиеЛица</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="18129f08-38d9-4603-8678-4d80fa34a235">
+      <name>ИгровойНомер</name>
+      <synonym>
+        <key>ru</key>
+        <value>Игровой номер</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>2</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

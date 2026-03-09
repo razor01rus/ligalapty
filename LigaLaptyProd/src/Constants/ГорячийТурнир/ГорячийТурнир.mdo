@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2effc947-ae2c-423e-83a9-ea1f95584b07">
+  <producedTypes>
+    <managerType typeId="4f041230-66a1-4033-a3c4-b8d8fa37a7e4" valueTypeId="e7880db2-5b08-45f1-a4c9-2145e703058d"/>
+    <valueManagerType typeId="5d9fe225-d9fd-41c6-a6ed-9e0358b0bc68" valueTypeId="5eadbd60-449c-439d-93c3-a2e13f4a3ac1"/>
+    <valueKeyType typeId="a2bbdb18-2464-43fe-a3d9-a4d4ba32df5a" valueTypeId="912e51db-21ab-4f5a-873a-d242b97e2340"/>
+  </producedTypes>
+  <name>ГорячийТурнир</name>
+  <synonym>
+    <key>ru</key>
+    <value>Горячий турнир</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.СпортивныеТурниры</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

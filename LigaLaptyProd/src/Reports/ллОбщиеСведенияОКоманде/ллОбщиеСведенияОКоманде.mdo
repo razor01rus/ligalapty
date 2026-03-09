@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="53a7c707-4595-41d1-bd0f-09bb8c5b5063">
+  <producedTypes>
+    <objectType typeId="eef76b63-a821-48a1-8fda-e1ecd972aab7" valueTypeId="a91eb167-7f10-49ce-acde-c3af6c073360"/>
+    <managerType typeId="0d08ef0f-1ec5-4703-8a9a-e9cf4c40ae38" valueTypeId="7b75d6fb-3f0d-4003-82ac-cb3f8861e7d5"/>
+  </producedTypes>
+  <name>ллОбщиеСведенияОКоманде</name>
+  <synonym>
+    <key>ru</key>
+    <value>Общие сведения о команде</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ллОбщиеСведенияОКоманде.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="a3846807-7f15-4e12-98f7-aed19ac1386a">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

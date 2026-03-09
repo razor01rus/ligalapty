@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4664e56d-1ebd-4dc4-b1a8-e45b452c6a0f">
+  <producedTypes>
+    <selectionType typeId="a06396a9-5c37-41b6-8377-62def4c7f7ed" valueTypeId="df4948de-0503-4e12-a1ba-63ef151df800"/>
+    <listType typeId="f98c7cbe-f44e-454b-9234-ac192a14cff3" valueTypeId="48b2a311-9266-4679-81de-183954ee3e28"/>
+    <managerType typeId="c714df18-3c7f-40b9-9b40-f5dadb9eef09" valueTypeId="a5446074-850a-4d6d-9c01-ba0eb35a2293"/>
+    <recordSetType typeId="2ffd98b1-e418-47a6-93d6-607b1aca4917" valueTypeId="ab92e61c-f639-4d8b-a5b1-d4d9059d2c57"/>
+    <recordKeyType typeId="1215ed28-08cb-4f56-8fa6-87252a5658d9" valueTypeId="59eb3427-de50-4fa4-91a9-2e3e5341ba8f"/>
+    <recordType typeId="5ce19891-549f-43a9-b51a-1e5eb67788bd" valueTypeId="febd2563-976f-44f0-9ec9-701c28c67772"/>
+    <recordManagerType typeId="8b9f9bb8-4166-4fab-b09b-a242855dc469" valueTypeId="9ca93a70-9c77-4d37-8247-feab3348ef65"/>
+  </producedTypes>
+  <name>Игры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Игры</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="60563619-9b3a-4b64-bc36-0867e4149281">
+    <name>СпортивныйТурнир</name>
+    <synonym>
+      <key>ru</key>
+      <value>Спортивный турнир</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СпортивныеТурниры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="c749bcca-e262-4920-94a1-dbf83f3d1ba6">
+    <name>НабранныеОчкиДомашняя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Набранные очки (домашняя)</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="424f2e5d-1155-4bbd-a189-2947b6f29e08">
+    <name>НабранныеОчкиГостевая</name>
+    <synonym>
+      <key>ru</key>
+      <value>Набранные очки (гостевая)</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="08dd6ce6-31e7-4cd5-9585-22b0c43faf2a">
+    <name>ДатаОкончания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Окончание</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Дата окончания записи календаря</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="10ad62d7-00fa-499f-bf36-a11bd712a04c">
+    <name>Тур</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тур</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="a2126054-0890-49df-a566-454b1dc72d1f">
+    <name>СхемаТурнира</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема турнира</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СхемыТурнира</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="4164f145-b681-458e-bf95-0906125bd7cc">
+    <name>КатегорияДомашнейКоманды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Категория домашней команды</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Категории</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="07ac2e59-da46-45f3-9e97-f00a5d4e936d">
+    <name>КатегорияГостевойКоманды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Категория гостевой команды</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Категории</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="6f04da50-ff8d-4584-85ae-23d7f3d83e7f">
+    <name>ДомашняяКоманда</name>
+    <synonym>
+      <key>ru</key>
+      <value>Домашняя команда</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="9b5823c4-0e1f-48b6-bb42-355cbdca0e4d">
+    <name>ГостеваяКоманда</name>
+    <synonym>
+      <key>ru</key>
+      <value>Гостевая команда</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

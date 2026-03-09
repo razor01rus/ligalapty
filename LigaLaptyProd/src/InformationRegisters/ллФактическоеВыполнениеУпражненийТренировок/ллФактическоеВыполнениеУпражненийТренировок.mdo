@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a2f21991-1bd3-45ee-bc3e-3d60fa7d9bde">
+  <producedTypes>
+    <selectionType typeId="84723723-fce1-4d91-9b3b-b5a233a74076" valueTypeId="3d9e7a37-1455-482e-adc9-c9f73257decf"/>
+    <listType typeId="d8a90ca7-6bb9-48cc-9da4-0644f85e2b3f" valueTypeId="8e021b04-aac4-4f3a-9687-d35300b701d6"/>
+    <managerType typeId="46c4cd0e-44de-4065-af35-69441c58cb6f" valueTypeId="4af58c98-abec-4183-ac1c-43b2bf397ad9"/>
+    <recordSetType typeId="68396b52-77ae-4a05-9541-2642d61afa25" valueTypeId="a2cdd63b-3d65-48b8-b4d8-67cb4978028e"/>
+    <recordKeyType typeId="c956d727-1845-49bf-89a7-2efe84cb1b5f" valueTypeId="42f4dcee-1600-490a-adf1-c05a3098a485"/>
+    <recordType typeId="e050da9d-e394-4e70-9c16-488710075aea" valueTypeId="057efa70-cc9e-4587-b51f-b9e80b484b31"/>
+    <recordManagerType typeId="90f19b37-2aef-4291-b2e7-ec968d803e7b" valueTypeId="5884b767-607c-410b-b45c-0bdc99e235c1"/>
+  </producedTypes>
+  <name>ллФактическоеВыполнениеУпражненийТренировок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Фактическое выполнение упражнений (тренировок)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="31373a01-a85a-4ec3-95dd-79103396e1ca">
+    <name>Результат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="3cf1289c-c3c3-4e62-9231-7647ee0f2370">
+    <name>ДатаТренировки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата тренировки</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="db82f588-3741-4976-ad52-aec297f61df1">
+    <name>Участник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Участник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="ad43c0a4-7e5f-43c5-957c-50ca75edd227">
+    <name>Упражнение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Упражнение</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ллТренировкиИУпражнения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="77638b65-9fc2-4f87-b445-d8fa9b7cb4ef">
+    <name>Команда</name>
+    <synonym>
+      <key>ru</key>
+      <value>Команда</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

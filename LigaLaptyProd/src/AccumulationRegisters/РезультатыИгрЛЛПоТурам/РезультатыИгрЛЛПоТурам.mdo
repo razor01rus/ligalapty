@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="61e698c5-c422-4025-b1fd-d29bc1512663">
+  <producedTypes>
+    <selectionType typeId="1ae25aaa-63ec-4092-a3f4-417cac014c09" valueTypeId="af77104b-293b-4ae1-99c6-ed4f68462d62"/>
+    <listType typeId="c9170aad-2eb4-4995-9105-3645c2e4fa43" valueTypeId="ea39ef72-42dc-41f4-8e0c-23350bdb0ca5"/>
+    <managerType typeId="8fc4555f-2a74-4c87-adf1-3ac2f1c4d536" valueTypeId="4adad1d8-6abc-4291-a4fa-0908b9d6dff2"/>
+    <recordSetType typeId="189e8fe9-7d56-4b93-b1b0-57cfbac86e33" valueTypeId="5af65dbe-21ab-452e-9950-53a637509f7b"/>
+    <recordKeyType typeId="9b0910e5-5a98-4917-ad8a-98827e19e8fc" valueTypeId="a32dff1b-f392-4217-bf26-808046914522"/>
+    <recordType typeId="260a2465-bab4-4e14-afd4-126e403b9f32" valueTypeId="ae660b8d-b4b9-4bca-bc98-bae9e174fe34"/>
+  </producedTypes>
+  <name>РезультатыИгрЛЛПоТурам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Результаты игр ЛЛ по турам</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="5a0f37a9-eabf-475e-a762-5405b0ca20e9">
+    <name>КоличествоПобед</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество побед</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="1a34d6a0-a5b2-4266-9a04-273650c597ad">
+    <name>КоличествоНичья</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество ничья</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="89ed87dc-8b02-4652-a4d3-dd0b03578317">
+    <name>КоличествоПоражений</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество поражений</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="1035fbc0-519d-4167-8e48-ecc820003327">
+    <name>КоличествоОчковВИгре</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество очков в игре</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="d2f2b46d-8a1b-45eb-80b8-121fb15c9b7d">
+    <name>КоличествоОчковСоперникаВИгре</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество очков соперника в игре</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="0887c4a2-55b4-4f30-999e-8f87b80ee434">
+    <name>КоличествоОчков</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество очков</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="e9ef2b42-2664-4350-87e9-8a054b2a2c97">
+    <name>КоличествоИгр</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество игр</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <attributes uuid="d085a4ee-1657-4013-bca2-ba9ccbdc621c">
+    <name>РазницаОчков</name>
+    <synonym>
+      <key>ru</key>
+      <value>Разница очков</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </attributes>
+  <dimensions uuid="26f8c37a-be1c-4772-ad6c-4af1917559d1">
+    <name>СпортивныйТурнир</name>
+    <synonym>
+      <key>ru</key>
+      <value>Спортивный турнир</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СпортивныеТурниры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="f8791296-2246-44af-991e-dd156cab08d5">
+    <name>Тур</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тур</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="5029fa3b-3d76-49c4-a0ff-cfca06e192e6">
+    <name>Команда</name>
+    <synonym>
+      <key>ru</key>
+      <value>Команда</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="e5e2ec55-874b-4679-a148-f2e193dff4ab">
+    <name>СхемаТурнира</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема турнира</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СхемыТурнира</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="032d4c4c-90a7-4d2e-a1a4-121be8cd91ff">
+    <name>Категория</name>
+    <synonym>
+      <key>ru</key>
+      <value>Категория</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Категории</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

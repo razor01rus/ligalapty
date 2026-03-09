@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2ca0e6e8-6668-41f8-81c8-f90d3233e4b2">
+  <producedTypes>
+    <selectionType typeId="5f3898c1-17bf-4eaa-b433-faa94235a34d" valueTypeId="2a38ef13-2888-46c4-80ad-b738ccf2063f"/>
+    <listType typeId="1019d758-435c-4b03-9340-85036eafe1f6" valueTypeId="1f59f428-9f7c-4555-bca3-255e096b8ab7"/>
+    <managerType typeId="354d21f8-e48f-46fd-8594-6c2172d0a80a" valueTypeId="b7783ae1-9ad4-4d12-ada7-4d28b018323b"/>
+    <recordSetType typeId="a3432138-b97b-459a-a363-f7ec8705e09f" valueTypeId="97bc8698-65cb-493e-a445-52250d4c7b7e"/>
+    <recordKeyType typeId="1ee9d758-163e-4b7a-8fc9-bc82aeb7e95d" valueTypeId="ce2f1d20-2d68-417d-9a53-e0e1e452279e"/>
+    <recordType typeId="2e7642f3-e960-4780-a8b8-1880d2682df8" valueTypeId="0d6d5455-8b83-4d5d-949c-8028ae337550"/>
+    <recordManagerType typeId="b91e2ee7-ac12-47d6-9d2c-1f8f2de6498c" valueTypeId="384b23e7-7a22-4c4e-962f-3ef6b722c983"/>
+  </producedTypes>
+  <name>ФизЛицаСБессрочнойПодпиской</name>
+  <synonym>
+    <key>ru</key>
+    <value>Физ. лица с бессрочной подпиской</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <attributes uuid="88353974-9549-40a3-a613-5d8829792ebe">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>300</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <dimensions uuid="f3bf5a2e-1d82-4d68-bb82-da3b99a1af9a">
+    <name>ФизическоеЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Физическое лицо</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <commands uuid="c815f189-7752-4e74-b282-b6047ff370d6">
+    <name>ФизЛицаСБессрочнойПодпиской</name>
+    <synonym>
+      <key>ru</key>
+      <value>Физ. лица с бессрочной подпиской</value>
+    </synonym>
+    <group>FormNavigationPanelImportant</group>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:InformationRegister>

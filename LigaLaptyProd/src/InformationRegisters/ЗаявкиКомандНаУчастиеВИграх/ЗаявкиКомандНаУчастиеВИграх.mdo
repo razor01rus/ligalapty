@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="742c47ff-e853-4fb5-a901-ab80f5c861df">
+  <producedTypes>
+    <selectionType typeId="6555b7d0-0665-419b-9c9d-cdbd8edd2ca0" valueTypeId="b89aa652-a865-4134-af0d-b4699e1cabb2"/>
+    <listType typeId="7a63079b-1b62-417a-9aa5-38a1f1a58062" valueTypeId="e6f166e4-6bae-413d-a538-40dc8df0cb3d"/>
+    <managerType typeId="30ee278f-2dba-4d44-9b92-b7f72baf4389" valueTypeId="f90a8436-e779-4b1b-9f67-88246bdea7ce"/>
+    <recordSetType typeId="32be99b8-a8e5-48fe-8993-c6c2492ef466" valueTypeId="95058400-e2a6-4c24-965c-76c75bb54040"/>
+    <recordKeyType typeId="46b42eef-5d57-4d69-a40b-8cf868228697" valueTypeId="0cddde3c-f477-43c9-944d-be832a6b77c7"/>
+    <recordType typeId="78879e4b-b256-417c-ac60-5dae1088dd49" valueTypeId="6e8eaf02-e6d0-40db-a7ca-ccb72b2a5de1"/>
+    <recordManagerType typeId="b676df76-dc00-4609-bfbc-488f3973cacb" valueTypeId="09886ad3-b0e9-450b-8604-3ddab080a935"/>
+  </producedTypes>
+  <name>ЗаявкиКомандНаУчастиеВИграх</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заявки команд на участие в играх</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="cc28e26e-930f-451f-8d2b-f7e3617d017f">
+    <name>СпортивныйТурнир</name>
+    <synonym>
+      <key>ru</key>
+      <value>Спортивный турнир</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СпортивныеТурниры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="56ef8cad-9024-467b-bc44-b19305eb0b92">
+    <name>КомандаЛЛ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Команда ЛЛ</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="57dc6db1-439f-4e38-a6c6-461c1e3be166">
+    <name>ИгровойНомер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Игровой номер</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="0547d048-1df8-4fde-8173-3b1543b865d5">
+    <name>ИграЛЛ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Игра ЛЛ</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ИграЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="37c8b63a-591c-48a5-a827-83c1658c6841">
+    <name>Игрок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Игрок</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

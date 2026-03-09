@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2b6065df-9c66-44b0-a031-af096baf4df1">
+  <producedTypes>
+    <objectType typeId="646704ae-5f7e-45d3-9d94-1ce3ca0ed836" valueTypeId="adb69c89-24e6-4f84-b1e0-4f977b1e9d24"/>
+    <refType typeId="4e33da44-c404-4613-a3d9-79e3e16f57ef" valueTypeId="6b1a876c-f222-4c85-b363-56d67e09784a"/>
+    <selectionType typeId="88d349b1-e44e-4f35-81e2-aa1b6ebe9c5e" valueTypeId="2b988622-52dc-4f39-9a24-99ea8cb56cd3"/>
+    <listType typeId="9f07d69b-41fd-41fa-b5a5-e633fcca77c9" valueTypeId="4d4ff485-b19a-4755-841c-a57d20567a9e"/>
+    <managerType typeId="19e2d963-dc79-4174-8417-c556d23ac7b9" valueTypeId="f52fa20b-b2de-44b4-84ed-2f4a3930d4b4"/>
+  </producedTypes>
+  <name>УчетСтатистикиЗаИгру</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет статистики за игру</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.УчетСтатистикиЗаИгру.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <basedOn>Document.ЗаявкаКомандыНаИгру</basedOn>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.УчетСтатистикиЗаИгру.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.УчетСтатистикиЗаИгру.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Document.УчетСтатистикиЗаИгру.Form.ФормаВыбора</defaultChoiceForm>
+  <realTimePosting>Deny</realTimePosting>
+  <registerRecords>InformationRegister.УчетСтатистикиЗаИгру</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="d29d87c7-f850-4318-af9d-3aa243cfcf94">
+    <name>ЗаявкаНаИгру</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заявка на игру</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаявкаКомандыНаИгру</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="30148794-e08f-4c1b-811d-764fccc78f26">
+    <name>ИграЛЛ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Игра ЛЛ</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ИграЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9220c181-abeb-4af8-b1fc-c892ecb36531">
+    <name>КомандаЛЛ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Команда ЛЛ</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="a9949964-2589-4828-a46c-7d2c58464559">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f752782c-92b3-4658-8578-7343590e70f8">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="79e1bd4f-51a7-49e8-b0d1-e9a49bd7664e">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="d4bc97dc-aa59-403e-a567-3d4744edbf7a">
+    <producedTypes>
+      <objectType typeId="766b007b-0efb-4fdf-a759-b6ae0ee44dab" valueTypeId="8f1248bb-5d00-4ca4-96b5-f5fac38f65a6"/>
+      <rowType typeId="e12428e8-ef86-4adc-b5af-78854495d88e" valueTypeId="89e1058a-15ae-4fd5-8be7-850c53bef3f5"/>
+    </producedTypes>
+    <name>Статистика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статистика</value>
+    </synonym>
+    <fillChecking>ShowError</fillChecking>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="01040d7c-76d1-4c8e-a80d-16521ea5654b">
+      <name>ИгровойНомер</name>
+      <synonym>
+        <key>ru</key>
+        <value>Игровой номер</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>2</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="30d4471c-e948-4ec9-b520-aabcf225e1eb">
+      <name>Игрок</name>
+      <synonym>
+        <key>ru</key>
+        <value>Игрок</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ФизическиеЛица</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="fa7542a1-cb7f-4e6d-89e0-df68f1d764ba">
+      <name>ПринесенныеОчки</name>
+      <synonym>
+        <key>ru</key>
+        <value>Принесенные очки</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="b3e3ad9e-6fe3-4d8f-a2c1-eab19b118495">
+      <name>БоковойУдар</name>
+      <synonym>
+        <key>ru</key>
+        <value>Боковой удар</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="50f46779-6f5c-4de6-a810-a9ee40ff1b47">
+      <name>УдаровСверху</name>
+      <synonym>
+        <key>ru</key>
+        <value>Ударов сверху</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="fb2ce49b-4009-4ea4-856c-81d284d17d04">
+      <name>УдарСнизуСвеча</name>
+      <synonym>
+        <key>ru</key>
+        <value>Удар снизу (свеча)</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="e7979be8-88f4-4e3a-a5d6-c480db95ed68">
+      <name>УдарЗаЗаднююЛиниюПлощадки</name>
+      <synonym>
+        <key>ru</key>
+        <value>Удар за заднюю линию площадки</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="9fee5303-212b-4dd2-83ab-30c23f0e29f4">
+      <name>ВыходНаБиту</name>
+      <synonym>
+        <key>ru</key>
+        <value>Выход на биту</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="74779515-4b54-48ef-a745-09777133d53c">
+      <name>ПойманныеСвечи</name>
+      <synonym>
+        <key>ru</key>
+        <value>Пойманные свечи</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="0a9a12ea-f49d-4bdb-9bbe-12002fe53c95">
+      <name>УспешноеОсаливание</name>
+      <synonym>
+        <key>ru</key>
+        <value>Успешное осаливание</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="0fa0f345-743e-4ee7-8099-7044718bb144">
+      <name>УспешныйБросок</name>
+      <synonym>
+        <key>ru</key>
+        <value>Успешный бросок</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="045db33c-ca73-45b0-8205-ccde0bc491d5">
+      <name>РезультативныйУдарСверху</name>
+      <synonym>
+        <key>ru</key>
+        <value>Результативный удар сверху</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="c88e602a-000a-4e68-9e5b-8430298b4f3f">
+      <name>РезультативныйУдарСнизуСвеча</name>
+      <synonym>
+        <key>ru</key>
+        <value>Результативный удар снизу (свеча)</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="6008e649-ea8d-4bb7-81a1-a4aa02322e18">
+      <name>РезультативныйБоковойУдар</name>
+      <synonym>
+        <key>ru</key>
+        <value>Результативный боковой удар</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="5b6c7b1d-51fe-4a86-b542-cbedf2052a8d">
+      <name>СовершенныйУдарНаБите</name>
+      <synonym>
+        <key>ru</key>
+        <value>Совершенный удар на бите</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="e90ee2f8-6589-480b-b502-129a845d42d9">
+      <name>РезультативныйВыходНаБиту</name>
+      <synonym>
+        <key>ru</key>
+        <value>Результативный выход на биту</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="ffd0ff05-fc4e-42e0-8986-e48e84c558fc">
+      <name>ОшибкаПриПередаче</name>
+      <synonym>
+        <key>ru</key>
+        <value>Ошибка при передаче</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="925333b6-40f7-450d-a6fa-02f5505844f9">
+      <name>ОшибкаПриОсаливании</name>
+      <synonym>
+        <key>ru</key>
+        <value>Ошибка при осаливании</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="481679c8-0137-4b18-8698-a04f65f61367">
+      <name>УворотОтМяча</name>
+      <synonym>
+        <key>ru</key>
+        <value>Уворот от мяча</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="8e9f1035-32b2-462b-af07-4e2dfce6bc8b">
+      <name>ОшибкаПриПриемеУдара</name>
+      <synonym>
+        <key>ru</key>
+        <value>Ошибка при приеме удара</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="9f5f6dd0-c538-43aa-aeff-53fbb0bf8282">
+      <name>ОшибкаПриПриемеБроска</name>
+      <synonym>
+        <key>ru</key>
+        <value>Ошибка при приеме броска</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="24d76450-6be5-4fe2-a52f-f3ddf971da3c">
+      <name>ПеребежкаПриСвоемУдаре</name>
+      <synonym>
+        <key>ru</key>
+        <value>Перебежка при своем ударе</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

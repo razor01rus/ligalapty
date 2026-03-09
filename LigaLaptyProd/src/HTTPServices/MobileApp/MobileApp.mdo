@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9b6b9161-f230-4774-866c-24bc5773ec40">
+  <name>MobileApp</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мобильное приложение</value>
+  </synonym>
+  <rootURL>MobileApp</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="a7da5b15-3508-4c81-b529-6fe2171ccf39">
+    <name>Exchange</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обмен</value>
+    </synonym>
+    <template>/Exchange</template>
+    <methods uuid="1c995b31-4281-4a3d-bf86-09cef99b07f2">
+      <name>PUT</name>
+      <synonym>
+        <key>ru</key>
+        <value>PUT</value>
+      </synonym>
+      <httpMethod>PUT</httpMethod>
+      <handler>ExchangePUT</handler>
+    </methods>
+    <methods uuid="e1db5995-077c-41b3-9c16-15d97f0f53e0">
+      <name>GET</name>
+      <synonym>
+        <key>ru</key>
+        <value>GET</value>
+      </synonym>
+      <handler>ExchangeGET</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="a40541a9-f666-45f0-8350-485b07ac1e8e">
+    <name>GetData</name>
+    <synonym>
+      <key>ru</key>
+      <value>Get data</value>
+    </synonym>
+    <template>/GetData</template>
+    <methods uuid="ba6cc1bd-7ad7-48f1-8941-1e162520f4d4">
+      <name>GET</name>
+      <synonym>
+        <key>ru</key>
+        <value>GET</value>
+      </synonym>
+      <handler>GetDataGET</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="6d90568e-0df8-4746-bc30-15545cc98315">
+    <name>Ping</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ping</value>
+    </synonym>
+    <template>/Ping</template>
+    <methods uuid="54dc65ba-90a8-468d-b29f-438419a68352">
+      <name>Ping</name>
+      <synonym>
+        <key>ru</key>
+        <value>Ping</value>
+      </synonym>
+      <handler>PingPing</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="d9506c0d-6c58-4288-960d-ef916d3e3653">
+    <name>PutData</name>
+    <synonym>
+      <key>ru</key>
+      <value>Put data</value>
+    </synonym>
+    <template>/PutData</template>
+    <methods uuid="92556081-4689-4f85-a9d2-2a2e58e0560a">
+      <name>PUT</name>
+      <synonym>
+        <key>ru</key>
+        <value>PUT</value>
+      </synonym>
+      <httpMethod>PUT</httpMethod>
+      <handler>PutDataPUT</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

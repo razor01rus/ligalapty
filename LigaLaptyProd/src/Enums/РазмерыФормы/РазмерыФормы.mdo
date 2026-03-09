@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bafc43b3-a99f-4acd-a094-7897728158d2">
+  <producedTypes>
+    <refType typeId="a91c043a-3340-4bf8-9ac7-9dcaf3604c3b" valueTypeId="394a298d-13ab-4f3e-a469-c5981fe6df0a"/>
+    <listType typeId="8cfb6a7d-e234-4268-9919-21a43f285dc4" valueTypeId="ed3ed76d-763a-45fa-8d7b-9c21fbed80a4"/>
+    <managerType typeId="12f3e60b-84ad-48ff-8193-657bedc0e71e" valueTypeId="7ddf23a2-dcd3-47b5-bdc4-d6149b6228c7"/>
+  </producedTypes>
+  <name>РазмерыФормы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Размеры формы</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="48e3f756-347b-46e3-bf64-b02b849a4d0b">
+    <name>XS</name>
+    <synonym>
+      <key>ru</key>
+      <value>XS</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="407d3b0f-d1f8-4b24-ba9c-3959b9dea133">
+    <name>S</name>
+    <synonym>
+      <key>ru</key>
+      <value>S</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ed0f085b-77de-4ddc-93ea-46baf5f152e9">
+    <name>M</name>
+    <synonym>
+      <key>ru</key>
+      <value>M</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="98bf4c9f-b70f-42b4-8314-6096dc00cac9">
+    <name>L</name>
+    <synonym>
+      <key>ru</key>
+      <value>L</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="268a2357-d53d-4e8d-9990-1730d2874c68">
+    <name>XL</name>
+    <synonym>
+      <key>ru</key>
+      <value>XL</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="40e85236-c9c2-4ef1-b9e5-44b4ffb6ec66">
+    <name>XXL</name>
+    <synonym>
+      <key>ru</key>
+      <value>XXL</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e750e3cc-eb93-4e5b-8f85-9cd8a8419e4e">
+    <name>XXXL</name>
+    <synonym>
+      <key>ru</key>
+      <value>XXXL</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="49bcbd3a-09af-4fb0-9032-ecad76fe30c6">
+    <name>XXXXL</name>
+    <synonym>
+      <key>ru</key>
+      <value>XXXXL</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

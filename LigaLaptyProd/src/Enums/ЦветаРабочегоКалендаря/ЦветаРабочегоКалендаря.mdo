@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="de783141-f698-4ccc-97cb-d72bf4f9acae">
+  <producedTypes>
+    <refType typeId="22a66c28-a559-4de9-8f3b-ba3deaa41c0e" valueTypeId="9deb512c-4446-48f4-9b14-18508cb1aed3"/>
+    <listType typeId="f6bb73d8-62db-4d25-be89-0e0a54a61c97" valueTypeId="ea831442-97e5-41cf-9e43-f80f06ff994a"/>
+    <managerType typeId="341d5ad3-7ec5-4240-a3eb-bb6892c4edb5" valueTypeId="b39ef945-22f3-4a5d-b92c-08a0c032c1b1"/>
+  </producedTypes>
+  <name>ЦветаРабочегоКалендаря</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цвета рабочего календаря</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="23a7a011-4aef-4a6b-8b33-a61088f6c6bd">
+    <name>Нет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Нет</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6a623d37-1442-4001-a971-bd49a79113ee">
+    <name>Красный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Красный</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2099d9fd-1480-400b-b6cf-f2138b012e5b">
+    <name>Синий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Синий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c02319ff-b8b7-4689-9ad9-059ccc8cfcff">
+    <name>Желтый</name>
+    <synonym>
+      <key>ru</key>
+      <value>Желтый</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f3f7f645-e1eb-4d69-8a56-cba20ff8d68d">
+    <name>Зеленый</name>
+    <synonym>
+      <key>ru</key>
+      <value>Зеленый</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3daa6fbc-8269-443a-b67f-05f206408f5f">
+    <name>Оранжевый</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оранжевый</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
+  <commandsOrder>
+    <orderFragments>
+      <group>ActionsPanelTools</group>
+      <commands>DataProcessor.ЗаполнениеЗаявокНаИгру.StandardCommand.Open</commands>
+      <commands>DataProcessor.РасписаниеИгрСоревнований.StandardCommand.Open</commands>
+      <commands>DataProcessor.ТурнирнаяТаблицаСоревнований.StandardCommand.Open</commands>
+    </orderFragments>
+  </commandsOrder>
+</cmi:CommandInterface>

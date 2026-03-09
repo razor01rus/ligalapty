@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="44d852c0-d202-4fb9-b5b5-37cd98fc5d75">
+  <producedTypes>
+    <refType typeId="161371b8-0230-48aa-ba6b-abad0f2ed944" valueTypeId="16a30678-b0d0-485c-9a46-acdedded043e"/>
+    <listType typeId="5a09d211-ed3b-4e7d-b29a-df0247cfa1c8" valueTypeId="00133a45-4f41-4508-b690-f5b700367fb3"/>
+    <managerType typeId="6cd06975-ada0-48ca-9999-d87d10a87f86" valueTypeId="f787d417-59ca-4cf4-9555-d472f977f2b0"/>
+  </producedTypes>
+  <name>РолиПользователейВнешнихСистем</name>
+  <synonym>
+    <key>ru</key>
+    <value>Роли пользователей внешних систем</value>
+  </synonym>
+  <synonym>
+    <key>en</key>
+    <value>External systems use roles</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="64f98302-18f1-4002-bc46-dca160bf19d7">
+    <name>Клиент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Клиент</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Client</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ec665870-e4d0-40dd-9cc6-ffadb5c9c327">
+    <name>Тренер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тренер</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Coach</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="47664d4c-2cbd-4eda-8221-8251c23fdbed">
+    <name>Управляющий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Управляющий</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Manager</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

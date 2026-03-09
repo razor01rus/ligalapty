@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9352773f-9127-4b22-914a-a60212ce023e">
+  <producedTypes>
+    <refType typeId="fe329b86-a367-4c8a-b56b-ea809f07d56d" valueTypeId="6b39b3d5-7c81-4cf7-bc8b-0a3ea46ed430"/>
+    <listType typeId="a81d69ec-368c-4d17-b4d2-741f93b7024d" valueTypeId="c18403f8-d9f5-4318-84cd-3727aba25475"/>
+    <managerType typeId="b2a7f776-65e6-46b5-96cb-3a2de066b832" valueTypeId="215db8b8-2fb1-49d7-a9a6-db4a0ab21850"/>
+  </producedTypes>
+  <name>ОтображениеВремениЭлементов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображение времени элементов</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="016ddc69-44bf-484b-8b5e-efbe89c9cc0b">
+    <name>НеОтображать</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не отображать</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="468ff3b1-b554-4415-b035-3cce6b45b920">
+    <name>ВремяНачала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время начала</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d2440905-2022-4f90-beb1-23bf1352a438">
+    <name>ВремяНачалаИКонца</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время начала и конца</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

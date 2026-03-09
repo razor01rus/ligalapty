@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f2d226d5-62c3-4a4c-bc61-b737cd3d0352">
+  <producedTypes>
+    <selectionType typeId="bd401a20-82a5-4e33-be5b-ddd1a8e07766" valueTypeId="dba5d229-793c-4d40-8ac4-435d2860cb20"/>
+    <listType typeId="3f7aec69-afcd-4491-9949-e01f32a141bb" valueTypeId="b8d624c4-1dda-4f28-be62-3bd60248cf14"/>
+    <managerType typeId="c697dad6-ae7e-4ccb-b864-e9ee96c0a8ed" valueTypeId="7708095b-f1db-4e01-a034-0d6d2ca9dc50"/>
+    <recordSetType typeId="d080a176-b3eb-4e70-94d4-7a94f61a96f4" valueTypeId="68af4304-f970-4388-a941-65416deba4b1"/>
+    <recordKeyType typeId="41cff4fc-b775-46e4-9f1f-4abba498a52f" valueTypeId="d6f000a7-c7f7-4547-8b04-6f5994fde776"/>
+    <recordType typeId="ed3d241b-10bc-405c-b1e2-125301c348c4" valueTypeId="7a73175e-13cf-4571-b687-30aaaa5bb551"/>
+    <recordManagerType typeId="b06585bd-3ec7-4f33-ac28-f41da802e006" valueTypeId="aa957a65-ebc1-426a-aed8-a71ea59031ab"/>
+  </producedTypes>
+  <name>СклоненияПредставленийОбъектов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Склонения представлений объектов</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.СклоненияПредставленийОбъектов.Form.ФормаЗаписи</defaultRecordForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="59501a2c-5501-4939-b934-bd1fe5176c60">
+    <name>ИменительныйПадеж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Именительный падеж</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Представление, которое склоняется</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="17fa0939-e808-413e-8676-793a3b754e23">
+    <name>РодительныйПадеж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Родительный падеж</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Родительный падеж представления (именительного падежа)</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="31e40808-66e2-4488-a732-fae3b61e015a">
+    <name>ДательныйПадеж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дательный падеж</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Дательный падеж представления (именительного падежа)</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="cde1446a-463c-49e3-8848-0d2aae0f2579">
+    <name>ВинительныйПадеж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Винительный падеж</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Винительный падеж представления (именительного падежа)</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="04cdae88-9e0f-4b11-846e-cd62174a4a7c">
+    <name>ТворительныйПадеж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Творительный падеж</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Творительный падеж представления (именительного падежа)</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <resources uuid="f4fab427-aaf0-4693-8274-3cf68e2a06a8">
+    <name>ПредложныйПадеж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Предложный падеж</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Предложный падеж представления (именительного падежа)</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </resources>
+  <dimensions uuid="00088c89-bd42-448c-b1a8-d5daaca592dd">
+    <name>ХешПредставления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Хеш представления</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>40</length>
+      </stringQualifiers>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Хеш-сумма представления (именительного падежа), которое склоняется</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="b04b0b92-de4a-4c38-8383-212381667f25">
+    <name>Объект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Объект</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ОбъектСклонения</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Ссылка на элемент справочника, к которому относится представление или пустая ссылка (для случаев когда склонение представления выполнялось без указания ссылки на объект)</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="823f925c-b71f-42b1-a71e-0aab823f59c6">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0e3a6001-6ac7-47e1-b4d7-de7275ce0ca1">
+  <producedTypes>
+    <objectType typeId="c149016f-4a54-4f83-9eaa-11d0eb1793dd" valueTypeId="eff21711-acf9-40b4-a318-5f4d63863af4"/>
+    <managerType typeId="fdf89674-7934-4226-955e-41687b0fc2d8" valueTypeId="4ee0dc3b-b174-480c-9e8e-29dc5e989533"/>
+  </producedTypes>
+  <name>ЗаполнениеЗаявокНаИгру</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заполнение заявок на игру</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ЗаполнениеЗаявокНаИгру.Form.Форма</defaultForm>
+  <forms uuid="8156d47c-00b1-4339-a5ad-577eec7ca222">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

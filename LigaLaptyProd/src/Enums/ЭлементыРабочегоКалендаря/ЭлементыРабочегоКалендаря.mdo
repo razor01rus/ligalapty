@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="97232e6e-fb6d-4f78-890a-b1d8b94e87a8">
+  <producedTypes>
+    <refType typeId="1fc2de8a-8717-45b6-a301-91645928c223" valueTypeId="4bcdbd37-7c7e-4a8f-a8d1-8b18f35d219f"/>
+    <listType typeId="a19c9165-851f-4fd4-bd51-aa4f71e2aa10" valueTypeId="4b1584b2-8b51-4df0-a2bb-33c1f98a98e8"/>
+    <managerType typeId="b234f129-dc1f-4ac5-a6ed-c2a6a14565f4" valueTypeId="07b291fb-615c-490a-bf9f-6d04815a720b"/>
+  </producedTypes>
+  <name>ЭлементыРабочегоКалендаря</name>
+  <synonym>
+    <key>ru</key>
+    <value>Элементы рабочего календаря</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="c3eb4222-e5de-4b11-bf67-0713925349c4">
+    <name>Время</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d98284c2-b1d8-4e2c-968e-dcc4c40953b1">
+    <name>ВремяПодбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время подбора</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e8253bdf-f0be-45c1-9536-02cd282e9387">
+    <name>День</name>
+    <synonym>
+      <key>ru</key>
+      <value>День</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e72c0a70-042d-40b2-b171-ca6dd660212a">
+    <name>Мероприятие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мероприятие</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d714e9e7-1b33-4939-89b8-d772520ae93b">
+    <name>НадписьСобытияВесьДень</name>
+    <synonym>
+      <key>ru</key>
+      <value>Надпись события весь день</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ff689697-4ca6-47fa-8b23-13f0dadcfcfd">
+    <name>ПустаяЯчейка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пустая ячейка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="13642a5d-545f-4e51-a711-1e700435f21b">
+    <name>ПустаяЯчейкаВесьДень</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пустая ячейка весь день</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d0e5029c-942c-471c-af34-3db683e2c46e">
+    <name>Событие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Событие</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="82843bff-3ebd-4f26-af65-4764f9ed9a81">
+    <name>СобытиеВесьДень</name>
+    <synonym>
+      <key>ru</key>
+      <value>Событие весь день</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="065705c1-ec31-4a14-ab34-1d681508b41d">
+    <name>СобытиеВесьДеньПовторяющееся</name>
+    <synonym>
+      <key>ru</key>
+      <value>Событие весь день повторяющееся</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="558a7a1b-47b1-489b-996b-fbb582d005d1">
+    <name>СобытиеПовторяющееся</name>
+    <synonym>
+      <key>ru</key>
+      <value>Событие повторяющееся</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

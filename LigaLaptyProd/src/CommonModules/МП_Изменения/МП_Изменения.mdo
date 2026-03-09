@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="893ea899-b7c5-46b9-ad1c-8d706626c844">
+  <name>МП_Изменения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мобильное приложение. Изменения</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

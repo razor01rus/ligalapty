@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="230d3832-3e0e-4f29-8d1c-76b7c6ff02c7">
+  <producedTypes>
+    <objectType typeId="84902f3f-093d-4f1b-b01f-67280ac30690" valueTypeId="963b8543-563c-4408-b5bd-a31168249ebb"/>
+    <managerType typeId="b45c9140-e18f-4c77-a73d-641283236fbe" valueTypeId="ed8613f6-b9c3-486c-a41f-0d1763843005"/>
+  </producedTypes>
+  <name>ПроверкаАктивнойПодписки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проверка активной подписки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ПроверкаАктивнойПодписки.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="391eee65-99ba-497a-9197-a758dd3f8a5a">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

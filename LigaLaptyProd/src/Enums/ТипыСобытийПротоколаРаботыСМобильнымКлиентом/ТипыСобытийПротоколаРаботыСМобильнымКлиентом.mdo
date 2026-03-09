@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2a5c77fa-4e89-4fb4-842e-5e0860787d59">
+  <producedTypes>
+    <refType typeId="ee7911e8-a8ea-4632-a4fa-3727306d5372" valueTypeId="fca0b528-58d0-4355-a67d-1523e73e43e0"/>
+    <listType typeId="7fba50d2-f9f9-4508-8aba-9a5182e7725d" valueTypeId="5cea6ffd-669b-4a62-bc2f-bb0bd93a796a"/>
+    <managerType typeId="e68b6579-0af0-4914-8f38-3b55d1d5d262" valueTypeId="b3e3ea3d-3d29-4f43-ad5d-81fcd10bc519"/>
+  </producedTypes>
+  <name>ТипыСобытийПротоколаРаботыСМобильнымКлиентом</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы событий протокола работы с мобильным клиентом</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="4ff13dd5-46e2-4067-8a06-9046bd40fdb7">
+    <name>Информация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Информация</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5a857121-19c1-4258-b36b-a5cf51c50320">
+    <name>Ошибка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ошибка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fd9d04b1-98b6-4763-90a2-13c90f30ed33">
+    <name>Предупреждение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Предупреждение</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0375dfe2-842c-4c52-af31-a30ec6d77677">
+    <name>СообщениеОПроблемеОтПользователя</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сообщение о проблеме от пользователя</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

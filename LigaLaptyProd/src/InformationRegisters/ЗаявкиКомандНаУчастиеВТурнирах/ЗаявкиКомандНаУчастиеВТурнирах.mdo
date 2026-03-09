@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ca251c9c-4ec5-42b8-97c2-bc0bbab18c00">
+  <producedTypes>
+    <selectionType typeId="732c393c-2ffc-4616-aef5-b8fd7ec58481" valueTypeId="b78817bb-cec3-4d55-8abc-ca23c37e20d3"/>
+    <listType typeId="ebd42c6b-c133-4143-9b45-0fddb95b4444" valueTypeId="597669c2-15f9-455f-9307-1efafb7ea3d9"/>
+    <managerType typeId="3f47c003-ceb0-4793-9fc6-135e7af21759" valueTypeId="5537e83a-cd75-4fab-97d3-5c58e184b426"/>
+    <recordSetType typeId="9e60093a-17e9-44a0-bf50-504a0d15b949" valueTypeId="9386292e-e435-4efa-bd1f-f7e3cf232d44"/>
+    <recordKeyType typeId="5e0ff6f5-cda7-420d-a29d-88cf3d9b788a" valueTypeId="12f6e56d-a998-4811-b1b6-fcdacdf8db77"/>
+    <recordType typeId="b85df144-811a-4c72-9010-6b5ade9e8970" valueTypeId="ae37e1fb-386f-4cdd-92db-cbfd1b5b073d"/>
+    <recordManagerType typeId="e787f9ad-5353-48c8-8a65-ec65247b7cc6" valueTypeId="84783b68-308f-488f-a34d-209bc62a5257"/>
+  </producedTypes>
+  <name>ЗаявкиКомандНаУчастиеВТурнирах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заявки команд на участие в турнирах</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>RecorderPosition</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="c5d67132-6af7-46f7-be8a-010d7ae56676">
+    <name>СпортивныйТурнир</name>
+    <synonym>
+      <key>ru</key>
+      <value>Спортивный турнир</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СпортивныеТурниры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="ae4bf8e5-fd76-4edc-aeea-1969bdb47e31">
+    <name>КомандаЛЛ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Команда ЛЛ</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="e4e962bd-2ce5-4659-af06-dfb2281fb8f8">
+    <name>ИгровойНомер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Игровой номер</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="753a85f1-15ca-4744-83c2-2974d1f976ad">
+    <name>СтатусИгрока</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус игрока</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусыИгроковЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="87a5b4af-aa3a-49a4-869c-47198d4d5db2">
+    <name>Тренер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тренер</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="44698b25-836a-494e-96d7-feb45fd60b41">
+    <name>Капитан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Капитан</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="132b71ba-ae68-46a0-81c7-36199103e4c7">
+    <name>Представитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="92259695-2e84-4f71-b957-411e13fe9892">
+    <name>Игрок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Игрок</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

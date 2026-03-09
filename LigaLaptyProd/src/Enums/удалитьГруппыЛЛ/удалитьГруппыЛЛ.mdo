@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="528aa064-624d-4472-81b8-413f65f3214c">
+  <producedTypes>
+    <refType typeId="c3d94848-e3f7-4646-b2be-c9174bd7b656" valueTypeId="298b1308-95c7-4218-b89e-2b64be8fe92a"/>
+    <listType typeId="8f672f7f-96a8-4b52-944b-7e39e93294a8" valueTypeId="7b6a54ae-53e2-4922-8c75-8247485b00e3"/>
+    <managerType typeId="314d4365-cff1-4095-a2d0-92f65cba05c2" valueTypeId="29ab1297-b884-415a-b488-8b8dd6303b15"/>
+  </producedTypes>
+  <name>удалитьГруппыЛЛ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Удалить группы ЛЛ</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="ff0f7dec-473e-4426-b3d9-b760d307c460">
+    <name>Общая</name>
+    <synonym>
+      <key>ru</key>
+      <value>Общая</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="761b76d0-4ecd-4536-a174-da36ad79511b">
+    <name>Юг</name>
+    <synonym>
+      <key>ru</key>
+      <value>Юг</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fbf586d0-2e4b-407a-80b3-366601e761d2">
+    <name>Запад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запад</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2640ab6c-7176-4a20-b6e3-41d3cd46734a">
+    <name>Сибирь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сибирь</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="dd3e1491-f431-4f63-a4f2-82c5d7497de8">
+    <name>Урал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Урал</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

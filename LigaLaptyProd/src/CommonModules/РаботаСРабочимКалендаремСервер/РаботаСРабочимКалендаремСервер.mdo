@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cc3c48c7-2575-4cad-9fc3-045603b6df5f">
+  <name>РаботаСРабочимКалендаремСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с рабочим календарем сервер</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

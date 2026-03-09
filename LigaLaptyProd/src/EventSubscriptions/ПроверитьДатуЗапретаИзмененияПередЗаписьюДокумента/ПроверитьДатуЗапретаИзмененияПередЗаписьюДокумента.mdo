@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9234e7e5-bb0c-40f4-9fd0-305b649a96cd">
+  <name>ПроверитьДатуЗапретаИзмененияПередЗаписьюДокумента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проверить дату запрета изменения перед записью документа</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.ЗаявкаНаУчастиеВТурнирах</types>
+    <types>DocumentObject.ИграЛЛ</types>
+    <types>DocumentObject.УчетСтатистикиЗаИгру</types>
+    <types>DocumentObject.ЗаявкаКомандыНаИгру</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.ДатыЗапретаИзменения.ПроверитьДатуЗапретаИзмененияПередЗаписьюДокумента</handler>
+</mdclass:EventSubscription>

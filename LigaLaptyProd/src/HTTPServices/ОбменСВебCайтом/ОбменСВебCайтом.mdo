@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="878a631e-79b0-4a50-a962-8d0059238a35">
+  <name>ОбменСВебCайтом</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен с веб-cайтом</value>
+  </synonym>
+  <rootURL>ExchangeWebsite</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="9d0cc42b-d60d-49a0-b672-599c01b6a7dc">
+    <name>Ping</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ping</value>
+    </synonym>
+    <template>/ping</template>
+    <methods uuid="f02c9a3c-bfb5-4c67-82cc-0d65a22bff05">
+      <name>GET</name>
+      <synonym>
+        <key>ru</key>
+        <value>GET</value>
+      </synonym>
+      <handler>PingGET</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="e76af0bf-90f8-436b-9859-6c7f9d746e72">
+    <name>GetDate</name>
+    <synonym>
+      <key>ru</key>
+      <value>Get date</value>
+    </synonym>
+    <template>/{id}/getdate/{report}</template>
+    <methods uuid="fcd2447b-286e-471f-ba06-171047f89df8">
+      <name>GET</name>
+      <synonym>
+        <key>ru</key>
+        <value>GET</value>
+      </synonym>
+      <handler>GetDateGET</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

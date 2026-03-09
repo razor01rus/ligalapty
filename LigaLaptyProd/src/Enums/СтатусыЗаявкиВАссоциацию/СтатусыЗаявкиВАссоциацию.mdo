@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1a06264f-e9bf-4bb0-a3d9-671357f275b1">
+  <producedTypes>
+    <refType typeId="ed9d5c0c-6bec-4ab7-8648-798af2a4d951" valueTypeId="2ed7e39e-ce15-4b2b-8108-15a28f72c1ed"/>
+    <listType typeId="b87944b4-7925-4445-8f29-2e29bc477bb1" valueTypeId="c0fb7940-3feb-4d15-b042-c6e62884bc0a"/>
+    <managerType typeId="4499639d-c436-49cb-8bf2-388346cadd91" valueTypeId="81cb70dd-b88d-4f4b-9de7-a700fbd1c48a"/>
+  </producedTypes>
+  <name>СтатусыЗаявкиВАссоциацию</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы заявки в ассоциацию</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="e947e89d-6cbe-43c8-8e51-6a5cfeed335d">
+    <name>Новая</name>
+    <synonym>
+      <key>ru</key>
+      <value>Новая</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0da167c0-f7d3-443a-91c8-9907f70d8c63">
+    <name>Действует</name>
+    <synonym>
+      <key>ru</key>
+      <value>Действует</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="53787c6f-4474-4260-a484-66ee99dfa09e">
+    <name>ИстекСрокПодписки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Истек срок подписки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3f7ac7bd-a86f-4b4f-87ca-9ccd3e1ea0d1">
+    <name>Аннулирована</name>
+    <synonym>
+      <key>ru</key>
+      <value>Аннулирована</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

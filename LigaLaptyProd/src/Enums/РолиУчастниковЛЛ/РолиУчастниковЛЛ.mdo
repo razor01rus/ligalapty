@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="99659ac4-eca3-414e-b348-9f18b27fc969">
+  <producedTypes>
+    <refType typeId="3afd222c-6bdd-40ee-a2b4-985f4dcf66c4" valueTypeId="070e8626-aedc-4d85-be0d-ba9def0166c2"/>
+    <listType typeId="19b4a52e-f3a3-42dc-a8a8-a0ab0da8ee1d" valueTypeId="f5125e2a-8175-4382-a80f-d8d92d691ec7"/>
+    <managerType typeId="05e7c21e-5cec-41fe-9721-aa65b6c59c5b" valueTypeId="1c99dcde-678c-4b45-ae10-1a9e2989a2ee"/>
+  </producedTypes>
+  <name>РолиУчастниковЛЛ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Роли участников ЛЛ</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="c099e0ca-4077-4fc3-9317-1c35115c1558">
+    <name>ГлавныйСудья</name>
+    <synonym>
+      <key>ru</key>
+      <value>Cудья</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="81c427c9-acbe-4a87-8c6b-5a7d0757d352">
+    <name>Игрок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Игрок</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="924acf84-68eb-4c41-a856-ff7e2c395ed5">
+    <name>Тренер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тренер</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0ee325d5-4a87-4ba6-9fc2-763726ff2bd6">
+    <name>ПредставительКоманды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представитель команды</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="574d665e-a187-454a-be8d-f3768712c463">
+    <name>АналитикЛиги</name>
+    <synonym>
+      <key>ru</key>
+      <value>Аналитик лиги</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="31bf2c57-c64a-4394-becf-18c767a55c45">
+    <name>Администратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Администратор</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

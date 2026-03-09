@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a996241c-fa19-4258-8204-c1d78fdbae23">
+  <producedTypes>
+    <selectionType typeId="7a002211-2b60-464a-8955-a8c2254d3ee5" valueTypeId="7173e062-8922-4970-824d-1dbee8f66905"/>
+    <listType typeId="093624d0-ae0b-4e04-bccf-97812e0f0b1d" valueTypeId="05577a74-afb9-44a5-b848-4c2daf873d9d"/>
+    <managerType typeId="b4458d93-72cc-41ad-85ef-dc58d0315a20" valueTypeId="140c1aa7-4e72-4ffc-b8dc-23ca004725e2"/>
+    <recordSetType typeId="bc32c2d4-3cac-4118-9aae-6e9fccc29c7d" valueTypeId="448c9b5c-738d-4e0f-b4ec-54fc44b7546b"/>
+    <recordKeyType typeId="c0900d56-32a8-42dc-bd29-5e7e223bc139" valueTypeId="899d3d5e-0418-4d8d-af53-d0ea94e19227"/>
+    <recordType typeId="48ae24b8-5faf-4764-b006-ef0182d1c568" valueTypeId="5085c625-f85c-4ea6-bbbc-5b99d7ee5813"/>
+    <recordManagerType typeId="b6178cb0-efda-4bac-a102-bcce383091ce" valueTypeId="442eea23-0a14-4cc8-801d-5382dfa106b2"/>
+  </producedTypes>
+  <name>СведенияОСообщенияхОбменаСМобильнымиКлиентами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сведения о сообщениях обмена с мобильными клиентами</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="afafc61f-1492-4953-9ff9-b88f3555fed7">
+    <name>ДатаПередачиКлиенту</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата передачи клиенту</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="1042e713-600f-4615-9509-ed762ea46f6a">
+    <name>ВремяФормирования</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время формирования</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>1</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="40f0a321-6689-4cf5-8532-f8bd9bf8e6c8">
+    <name>КоличествоДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество данных</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="6f6f5ead-0093-4ffa-9046-d51010de3ad1">
+    <name>РазмерСообщения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Размер сообщения</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="f919c223-a7d5-44d0-819e-e085dafe830b">
+    <name>ВремяПодготовки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время подготовки</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>1</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="8b4d351a-9394-471e-b579-cf0ae4f224c7">
+    <name>НеобходимоПодготовитьОтвет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Необходимо подготовить ответ</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="2330b960-a1e7-4134-be4b-675309ddae4d">
+    <name>Сообщение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сообщение</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СообщенияИнтегрированныхСистем</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

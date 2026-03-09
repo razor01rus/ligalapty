@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="048cd2c9-e78d-47c5-a7d7-362b83455e22">
+  <producedTypes>
+    <objectType typeId="d488b8cd-ccd6-499d-829b-2b96faa4035d" valueTypeId="a5bc7da6-0869-49b7-bb2b-e9ec3e3ef9cb"/>
+    <managerType typeId="22aff54d-0f0d-4441-b3fe-53cca6474a64" valueTypeId="69305aea-d9b5-4230-ba93-51fc20f552aa"/>
+  </producedTypes>
+  <name>АктуализацияПодписчиковБусти</name>
+  <synonym>
+    <key>ru</key>
+    <value>Актуализация подписчиков Boosty</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.АктуализацияПодписчиковБусти.Form.Форма</defaultForm>
+  <forms uuid="821362a3-cf1f-43b9-9b61-bf54659ab864">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="748d127f-002b-4e0c-bc04-888dda55dcf9">
+  <producedTypes>
+    <refType typeId="10b2784f-f16c-40f9-8050-17f4a09a6f3a" valueTypeId="7bc76fc0-89f2-4817-b892-b28fc1bf4e28"/>
+    <listType typeId="7d846c67-68dd-476d-bc41-9f45f9066e4e" valueTypeId="ce5781cc-e8f2-44af-8d62-23bb81d4c819"/>
+    <managerType typeId="6830ee5a-b404-4328-bae6-6a383f5544c2" valueTypeId="f26856e3-cf57-49ab-90db-94c2eb1c2f22"/>
+  </producedTypes>
+  <name>МП_ТипыНастроекПользователей</name>
+  <synonym>
+    <key>ru</key>
+    <value>М п типы настроек пользователей</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="77029cff-e7fb-4324-8022-f3f194d359ee">
+    <name>ИспользоватьPushУведомления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Использовать Push уведомления</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8bde4f6c-f921-4541-9ffb-7e9053798be9">
+    <name>МаксимальныйРазмерВложения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Максимальный размер вложения</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ce21f036-66ca-4d1d-b541-0693a784f663">
+    <name>МаксимальныйРазмерФайлов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Максимальный размер файлов</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e79db23a-7349-4d73-91b2-6ac126fc7d5e">
+    <name>ПериодПервичнойЗагрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Период первичной загрузки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bfc034fe-9675-42d3-ae08-59815e7eeb61">
+    <name>ПодробныйПротоколОбменаСМобильнымУстройством</name>
+    <synonym>
+      <key>ru</key>
+      <value>Подробный протокол обмена с мобильным устройством</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2abc05e3-e585-4527-92cb-383d33b7a139">
+    <name>СинхронизацияУчетаВремени</name>
+    <synonym>
+      <key>ru</key>
+      <value>Синхронизация учета времени</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fad12702-e453-42b4-9be4-bcd1b319f656">
+    <name>СрокУстареванияДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Срок устаревания данных</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d61d6c32-efa3-4ba4-9954-3b6b786fada5">
+    <name>ФорматыПередаваемыхФайлов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форматы передаваемых файлов</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0d327709-99f4-4a4d-8ffd-559c4712772b">
+    <name>СпособУказанияВремени</name>
+    <synonym>
+      <key>ru</key>
+      <value>Способ указания времени</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

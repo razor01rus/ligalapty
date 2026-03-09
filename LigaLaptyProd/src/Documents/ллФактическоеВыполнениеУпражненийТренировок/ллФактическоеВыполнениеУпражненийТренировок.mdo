@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bd6d0ff8-ba73-4b83-8de9-95ee9cf651c3">
+  <producedTypes>
+    <objectType typeId="bc59c604-05b5-4015-9b61-a00df20ecdd2" valueTypeId="e4fdd1df-25b6-47b2-9c6d-7457f7ed46b9"/>
+    <refType typeId="432c8682-b7c6-43f7-ae9d-ec30207e4eb5" valueTypeId="d35f166f-988f-48d1-a8a9-725957cbfbfc"/>
+    <selectionType typeId="76c32e62-9420-4718-be47-b188eb52db6d" valueTypeId="8963e175-92a7-4918-af1f-c7b191fb7385"/>
+    <listType typeId="df102213-e3d1-46d4-a504-22d856739091" valueTypeId="3a582754-7052-474b-8466-a2b6cc2984d4"/>
+    <managerType typeId="b75e1bc9-878f-48d2-b7f5-180ac6b86f0e" valueTypeId="2eef5e20-da49-436d-9a0f-dcd48ee51a19"/>
+  </producedTypes>
+  <name>ллФактическоеВыполнениеУпражненийТренировок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Фактическое выполнение упражнений (тренировок)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ллФактическоеВыполнениеУпражненийТренировок.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ллФактическоеВыполнениеУпражненийТренировок.Form.ФормаДокумента</defaultObjectForm>
+  <registerRecords>InformationRegister.ллФактическоеВыполнениеУпражненийТренировок</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="421bba12-ef70-498a-9e2c-f2de1cc17854">
+    <name>ДатаТренировки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата тренировки</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="23506c0b-a252-4264-9a69-4d883db339ec">
+    <name>ЗаполнитьПоИграм</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заполнить по играм</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:BooleanValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d837ad06-4a51-44d9-9703-1a31381e3d2a">
+    <name>УчетСтатистикиЗаИгру</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учет статистики за игру</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.УчетСтатистикиЗаИгру</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="40497ca9-98c2-4d4e-88da-468df66b0d31">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="edb4ca4d-6f0c-48fd-9793-b41cd666669f">
+    <producedTypes>
+      <objectType typeId="1d753caa-74e1-4e12-a469-c6fe0dd25490" valueTypeId="bf03673a-9d6d-4325-8140-dac0d26c8ebe"/>
+      <rowType typeId="83993231-8f3c-46e7-8594-dca05f67ffad" valueTypeId="f8a3d20d-6084-47cd-b1c0-d064762bd5fd"/>
+    </producedTypes>
+    <name>УчастникиЗанятий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Участники занятий</value>
+    </synonym>
+    <attributes uuid="b3f09b38-efc3-40e6-943d-b0d21971fe50">
+      <name>Участник</name>
+      <synonym>
+        <key>ru</key>
+        <value>Участник</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ФизическиеЛица</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="9ff99fbc-7310-478b-95e7-9e9b070dea23">
+      <name>Упражнение</name>
+      <synonym>
+        <key>ru</key>
+        <value>Упражнение</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ллТренировкиИУпражнения</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="89c0eb82-6b4d-4b15-b510-f59e1d3e33a6">
+      <name>Результат</name>
+      <synonym>
+        <key>ru</key>
+        <value>Результат</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>5</precision>
+          <scale>2</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="dc4aa11e-e647-42a6-943d-2b38402e35d4">
+      <name>ТренировочнаяКоманда</name>
+      <synonym>
+        <key>ru</key>
+        <value>Тренировочная команда</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.КомандыЛЛ</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

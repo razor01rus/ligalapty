@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d2de01c9-6942-40a2-af5d-fe1ad19a541c">
+  <name>ЗагруженнаяКартинка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загруженная картинка</value>
+  </synonym>
+  <availabilityForChoice>true</availabilityForChoice>
+</mdclass:CommonPicture>

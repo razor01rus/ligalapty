@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ad7ca60e-7b91-47e1-b6ce-2f17a4be534d">
+  <producedTypes>
+    <selectionType typeId="f9ab5e5d-4c7a-4612-b83f-c5218a5f70f1" valueTypeId="312b25da-81e9-44ee-81aa-71654b42a405"/>
+    <listType typeId="a1095398-a02e-45f8-892e-fcf1220080fd" valueTypeId="95d1ec9f-e402-4aba-aa6c-b946831ae700"/>
+    <managerType typeId="58052b1e-ed40-479e-891f-32e4eee11a2d" valueTypeId="aad570ef-72a7-4884-b37e-70187a162593"/>
+    <recordSetType typeId="3fdbc628-08b7-4ca3-9cad-a6b2e69b5045" valueTypeId="049952db-eeb6-403f-9309-4ecf41acdd61"/>
+    <recordKeyType typeId="74b1be43-24aa-47ad-97ae-aee3d911cf16" valueTypeId="fb323e90-c248-4691-876d-1b3f43d3a29e"/>
+    <recordType typeId="bfe0cb7a-f55e-4cce-b954-743818ec6ef3" valueTypeId="673ac304-8fb2-469e-b80b-9e7b6712ce3c"/>
+    <recordManagerType typeId="f8deedc0-f834-46d1-963c-288428c2b310" valueTypeId="46f3c9ab-b667-4ed1-babe-21d57cfe0c8f"/>
+  </producedTypes>
+  <name>МП_ТурнирыДляОбмена</name>
+  <synonym>
+    <key>ru</key>
+    <value>Турниры для обмена</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="ac55b4ed-04ae-4693-99bc-7786d17814f3">
+    <name>СпортивныйТурнир</name>
+    <synonym>
+      <key>ru</key>
+      <value>Спортивный турнир</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СпортивныеТурниры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

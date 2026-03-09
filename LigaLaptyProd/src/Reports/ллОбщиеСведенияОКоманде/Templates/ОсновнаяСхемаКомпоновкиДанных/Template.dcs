@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Игрок</dataPath>
+			<field>Игрок</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КомандаЛЛ</dataPath>
+			<field>КомандаЛЛ</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ФИО</dataPath>
+			<field>ФИО</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаРождения</dataPath>
+			<field>ДатаРождения</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОбхватГруди</dataPath>
+			<field>ОбхватГруди</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ИгровойНомер</dataPath>
+			<field>ИгровойНомер</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОбхватТалии</dataPath>
+			<field>ОбхватТалии</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РазрядЗвание</dataPath>
+			<field>РазрядЗвание</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Вес</dataPath>
+			<field>Вес</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Рост</dataPath>
+			<field>Рост</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>удалитьСпортивныйТурнир</dataPath>
+			<field>удалитьСпортивныйТурнир</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>удалитьКомандаЛЛ</dataPath>
+			<field>удалитьКомандаЛЛ</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>удалитьГруппаЛЛ</dataPath>
+			<field>удалитьГруппаЛЛ</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ФизическоеЛицо</dataPath>
+			<field>ФизическоеЛицо</field>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	ЗаявкиКомандНаУчастиеВТурнирахСрезПоследних.КомандаЛЛ КАК КомандаЛЛ,
+	ЕСТЬNULL(ФизическиеЛица.ФИО, "") КАК ФИО,
+	ЕСТЬNULL(ФизическиеЛица.ДатаРождения, ДАТАВРЕМЯ(1, 1, 1)) КАК ДатаРождения,
+	ЗаявкиКомандНаУчастиеВТурнирахСрезПоследних.ИгровойНомер КАК ИгровойНомер,
+	ЕСТЬNULL(ФизическиеЛица.РазрядЗвание, ЗНАЧЕНИЕ(Перечисление.РазрядЗвание.ПустаяСсылка)) КАК РазрядЗвание,
+	ЕСТЬNULL(ллАнтропометрияСрезПоследних.Вес, 0) КАК Вес,
+	ЕСТЬNULL(ллАнтропометрияСрезПоследних.Рост, 0) КАК Рост,
+	ЕСТЬNULL(ллАнтропометрияСрезПоследних.ОбхватГруди, 0) КАК ОбхватГруди,
+	ЕСТЬNULL(ллАнтропометрияСрезПоследних.ОбхватТалии, 0) КАК ОбхватТалии
+ПОМЕСТИТЬ ВТ_Итог
+ИЗ
+	РегистрСведений.ЗаявкиКомандНаУчастиеВТурнирах.СрезПоследних(&amp;ТекДата, ) КАК ЗаявкиКомандНаУчастиеВТурнирахСрезПоследних
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.ФизическиеЛица КАК ФизическиеЛица
+		ПО ЗаявкиКомандНаУчастиеВТурнирахСрезПоследних.Игрок = ФизическиеЛица.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.ллАнтропометрия.СрезПоследних(&amp;ТекДата, ) КАК ллАнтропометрияСрезПоследних
+		ПО ЗаявкиКомандНаУчастиеВТурнирахСрезПоследних.Игрок = ллАнтропометрияСрезПоследних.ФизическоеЛицо
+ГДЕ
+	ЗаявкиКомандНаУчастиеВТурнирахСрезПоследних.СтатусИгрока = ЗНАЧЕНИЕ(Перечисление.СтатусыИгроковЛЛ.Участник)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_Итог.КомандаЛЛ КАК КомандаЛЛ,
+	ВТ_Итог.ФИО КАК ФИО,
+	ВТ_Итог.ДатаРождения КАК ДатаРождения,
+	ВТ_Итог.ИгровойНомер КАК ИгровойНомер,
+	ВТ_Итог.РазрядЗвание КАК РазрядЗвание,
+	ВТ_Итог.Вес КАК Вес,
+	ВТ_Итог.Рост КАК Рост,
+	ВТ_Итог.ОбхватГруди КАК ОбхватГруди,
+	ВТ_Итог.ОбхватТалии КАК ОбхватТалии
+ИЗ
+	ВТ_Итог КАК ВТ_Итог
+ГДЕ
+	ВТ_Итог.КомандаЛЛ = &amp;КомандаЛЛ
+
+УПОРЯДОЧИТЬ ПО
+	ДатаРождения</query>
+	</dataSet>
+	<parameter>
+		<name>Период</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>КомандаЛЛ</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Команда</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.КомандыЛЛ</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ТекДата</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Текущая дата</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+		<dcsset:settings xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СистемныеПоля.НомерПоПорядку</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ФИО</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДатаРождения</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ИгровойНомер</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>РазрядЗвание</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Рост</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Вес</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ОбхватГруди</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ОбхватТалии</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>КомандаЛЛ</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>9c407e21-dcb1-48c0-b71d-6acc81057bdb</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ТекДата</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardBeginningDate">
+						<v8:variant xsi:type="v8:StandardBeginningDateVariant">BeginningOfThisDay</v8:variant>
+					</dcscor:value>
+					<dcsset:userSettingID>f65e52ea-637b-4348-af1a-098b5de85953</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Заголовок</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Общие сведения о команде</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

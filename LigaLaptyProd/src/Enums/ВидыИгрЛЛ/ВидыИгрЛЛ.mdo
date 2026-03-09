@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cb981969-0e74-4b02-aafb-a871ca71d027">
+  <producedTypes>
+    <refType typeId="712d6d74-b6cd-47f2-987b-d96b63e1d79b" valueTypeId="1bea5026-d9bc-48bf-893d-c7bce5eb8783"/>
+    <listType typeId="47dae99a-cb44-4da5-a382-54b144562e40" valueTypeId="7ac4abb2-4175-45d7-aec2-2f1b93c5c1e9"/>
+    <managerType typeId="891c2bf6-bd34-420f-9df7-375e2479846e" valueTypeId="cfe48f5f-f771-4104-a1fc-04dc200b90be"/>
+  </producedTypes>
+  <name>ВидыИгрЛЛ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды игр ЛЛ</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="0c00c905-7a91-4cdc-a4a3-2ddd1e991fc2">
+    <name>ОднаВосьмая</name>
+    <synonym>
+      <key>ru</key>
+      <value>Одна восьмая</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="360fc0fd-fedc-47e5-b74d-e6e9d6557938">
+    <name>Четвертьфинал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Четвертьфинал</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="98912ac9-ce79-45cc-a78b-39af54a6d643">
+    <name>Полуфинал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Полуфинал</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fcb2539a-91e4-43eb-b261-8e0460470fff">
+    <name>Финал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Финал</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2a2f7ac5-5349-4db4-a1ba-4c0a706aa236">
+    <name>ИграВГруппе</name>
+    <synonym>
+      <key>ru</key>
+      <value>Игра в группе</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

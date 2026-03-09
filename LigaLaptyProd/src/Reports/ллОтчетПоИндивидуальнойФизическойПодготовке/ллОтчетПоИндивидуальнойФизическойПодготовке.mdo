@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2a0d79b1-1381-4f99-9387-bac05fbf5169">
+  <producedTypes>
+    <objectType typeId="2f9d3aec-1d43-46a4-8220-61b1b812645d" valueTypeId="c167f166-969e-4da0-9ef3-325c7d2bf1b6"/>
+    <managerType typeId="41114fc1-dfff-4592-8459-6e88d5fd00f3" valueTypeId="2ee84163-cb5f-4bdd-b969-82e15745a178"/>
+  </producedTypes>
+  <name>ллОтчетПоИндивидуальнойФизическойПодготовке</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчет по индивидуальной физической подготовке</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.ллОтчетПоИндивидуальнойФизическойПодготовке.Form.ФормаОтчета</defaultForm>
+  <attributes uuid="b475a726-e7ce-46e0-98b4-0c9ebb24779a">
+    <name>ГруппаУпражнений</name>
+    <synonym>
+      <key>ru</key>
+      <value>Группа упражнений</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ллТренировкиИУпражнения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <choiceFoldersAndItems>Folders</choiceFoldersAndItems>
+  </attributes>
+  <attributes uuid="d34cfe4f-ae7b-4181-8795-22b81bd14f52">
+    <name>ПолеТабДок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поле таб док</value>
+    </synonym>
+    <type>
+      <types>SpreadsheetDocument</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="b4809a4e-290d-4ca5-8ecb-e841f676038a">
+    <name>Команда</name>
+    <synonym>
+      <key>ru</key>
+      <value>Команда</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="ba917169-630e-40fb-be69-cdfa966120ca">
+    <name>ФормированиеПериода</name>
+    <synonym>
+      <key>ru</key>
+      <value>Формирование периода</value>
+    </synonym>
+    <type>
+      <types>StandardPeriod</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <forms uuid="37654263-1945-499f-a63f-ef6597f19655">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="ddcd5e91-deaf-4a31-ba69-39fe845683f8">
+    <name>Макет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

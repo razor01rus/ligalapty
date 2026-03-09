@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9eb3fb72-bc37-459e-8c6f-9ad63bdac372">
+  <producedTypes>
+    <refType typeId="c557dffb-5cfe-4c28-8251-f84b8819abbb" valueTypeId="b110d45b-71f3-46c2-8b4d-5b1842ea2b1f"/>
+    <listType typeId="03d3b416-d4de-4a99-a7f8-84cc6a96d9d8" valueTypeId="2b66400a-a08b-4e0e-8080-61bbdd6ca6b2"/>
+    <managerType typeId="7579f66f-805f-4284-987b-0b3633638ab9" valueTypeId="1fab2ceb-8cee-47ff-abdb-92c0c030dd1e"/>
+  </producedTypes>
+  <name>ТипыОтветственныхЛиц</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы ответственных лиц</value>
+  </synonym>
+  <synonym>
+    <key>en</key>
+    <value>Types of persons</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="95415ae2-aa1c-40eb-8412-f30c3640afaf">
+    <name>ГлавныйБухгалтер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Главный бухгалтер</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Chief accountant</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="15af1fd3-041b-45b1-8309-2c36a56273ab">
+    <name>Руководитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Руководитель</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Head</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

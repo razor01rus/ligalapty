@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="187e0e46-f016-4f86-9b16-17c7d8b2d71b">
+  <name>МП_УдалениеСтарыхЗаписейПротокола</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очистка протокола работы с мобильными приложениями</value>
+  </synonym>
+  <methodName>CommonModule.МП_Служебный.УдалениеСтарыхЗаписейПротоколаСобытий</methodName>
+  <description>Очистка протокола работы с мобильными приложениями</description>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

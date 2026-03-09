@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ecb81437-c8be-4d91-94fd-e483d5565544">
+  <name>ОпределитьФормуПрисоединенногоФайла</name>
+  <synonym>
+    <key>ru</key>
+    <value>Определить форму присоединенного файла</value>
+  </synonym>
+  <source>
+    <types>CatalogManager.ЗаявкаНаАккредитациюПрисоединенныеФайлы</types>
+    <types>CatalogManager.ЗаявкаНаУчастиеВТурнирахПрисоединенныеФайлы</types>
+    <types>CatalogManager.ИграЛЛПрисоединенныеФайлы</types>
+  </source>
+  <event>FormGetProcessing</event>
+  <handler>CommonModule.РаботаСФайламиКлиентСервер.ОпределитьФормуПрисоединенногоФайла</handler>
+</mdclass:EventSubscription>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4345153a-bba2-4265-b9fb-60188f72fa3a">
+  <producedTypes>
+    <selectionType typeId="a8d2684c-a4a7-41e0-9952-2c97771d6bd3" valueTypeId="f21b0228-21fe-4442-a61e-2692cdd9f313"/>
+    <listType typeId="66a69843-3a9c-44aa-abcf-85a1c6996d39" valueTypeId="0fee98a8-2dc5-47d2-92b5-64f526da2117"/>
+    <managerType typeId="9877ee50-4b6a-416d-9d48-1cd98ed01e59" valueTypeId="3b1d2f3a-848b-4779-bc3f-4251698a32af"/>
+    <recordSetType typeId="90c2586d-63db-48fd-abef-68033a66d0d5" valueTypeId="a1b211bb-ddb6-4040-8d4f-e460a0bf2888"/>
+    <recordKeyType typeId="aa907963-201a-4a7f-8f06-1c7ca8addf99" valueTypeId="505af936-bbec-488f-ae5c-2c0aafe82f8a"/>
+    <recordType typeId="ca98a02f-e118-4f5e-983a-4fb144010006" valueTypeId="b0632748-4d03-4b0b-89e5-ddc4dcc354a9"/>
+    <recordManagerType typeId="20036f98-1b9f-484a-8281-321890265ebd" valueTypeId="b3563125-01c3-4e48-9f9f-e29f40905ef1"/>
+  </producedTypes>
+  <name>КатегорииКоманд</name>
+  <synonym>
+    <key>ru</key>
+    <value>Категории команд</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="90f291d0-bf9d-4107-8e4a-053aa6ea1cd9">
+    <name>Категория</name>
+    <synonym>
+      <key>ru</key>
+      <value>Категория</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Категории</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="77be26af-663d-4686-af9a-3898ba16087b">
+    <name>Команда</name>
+    <synonym>
+      <key>ru</key>
+      <value>Команда</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

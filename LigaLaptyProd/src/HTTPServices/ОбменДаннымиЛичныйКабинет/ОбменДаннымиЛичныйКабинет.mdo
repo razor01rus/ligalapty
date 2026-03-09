@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c7b2552e-0e65-4fa2-a6dd-98945ec4efe0">
+  <name>ОбменДаннымиЛичныйКабинет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен данными личный кабинет</value>
+  </synonym>
+  <rootURL>api</rootURL>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="d1f6a6e8-4fe7-4270-9a7a-5b2a347dbe75">
+    <name>ОбменДаннымиЛК</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обмен данными ЛК</value>
+    </synonym>
+    <template>/userRequests</template>
+    <methods uuid="ba227f12-f434-4def-8608-26c2b24ba00a">
+      <name>GetData</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get data</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>ОбменДаннымиЛКGetData</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

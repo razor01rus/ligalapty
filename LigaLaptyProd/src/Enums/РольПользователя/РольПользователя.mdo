@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="86e08145-d108-4a3a-9229-c5fe0a6aa7fa">
+  <producedTypes>
+    <refType typeId="0ba64970-f122-4801-b303-193e3e07d918" valueTypeId="51f53b7e-6a6c-48a1-b852-747c7f61d3b6"/>
+    <listType typeId="70b40864-14fb-420c-bf1f-6c372601d8e9" valueTypeId="3710a731-98be-4a1f-8970-8348b2d1bea4"/>
+    <managerType typeId="c652c548-e1c0-46bf-8971-b84047291089" valueTypeId="76d974d2-d25c-4247-b0f0-c41b7ad3d685"/>
+  </producedTypes>
+  <name>РольПользователя</name>
+  <synonym>
+    <key>ru</key>
+    <value>Роль пользователя</value>
+  </synonym>
+  <synonym>
+    <key>en</key>
+    <value>User role</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="e50cdacd-5b85-488a-b00d-8a84dd2568f4">
+    <name>АдминистраторБазыДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Администратор базы данных</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Database administrator</value>
+    </synonym>
+    <comment>Администратор базы данных</comment>
+  </enumValues>
+  <enumValues uuid="633f8410-fcf1-46a8-bba2-f9ad0591ba20">
+    <name>АдминистраторРецепции</name>
+    <synonym>
+      <key>ru</key>
+      <value>Администратор рецепции</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Receptionist</value>
+    </synonym>
+    <comment>Администратор рецепции</comment>
+  </enumValues>
+  <enumValues uuid="86a8bab5-ddab-4d54-8261-9f61feecab19">
+    <name>АдминистраторСалонаКрасоты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Администратор салона красоты</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Administrator of a beauty salon</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0698e485-d361-4cfe-b453-2fe367be01fa">
+    <name>Бармен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Бармен</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Bartender</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f417f287-624f-4c55-8e08-795f3f154537">
+    <name>Бухгалтер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Бухгалтер</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Accountant</value>
+    </synonym>
+    <comment>Бухгалтер</comment>
+  </enumValues>
+  <enumValues uuid="6a97f7a1-f8c3-46c8-9dd8-c4ccf62ced84">
+    <name>Директор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Директор</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Director</value>
+    </synonym>
+    <comment>Директор</comment>
+  </enumValues>
+  <enumValues uuid="35b6a843-ca27-4dc2-80ef-1e280a1a5cdc">
+    <name>Кассир</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кассир</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Cashier</value>
+    </synonym>
+    <comment>Кассир</comment>
+  </enumValues>
+  <enumValues uuid="3ef0f815-2a76-469a-b42c-73ddb6f40394">
+    <name>Кладовщик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кладовщик</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Storekeeper</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4ffeb768-200d-407e-88c9-7c765b38200c">
+    <name>МастерСалонаКрасоты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мастер салона красоты</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Beauty salon master</value>
+    </synonym>
+    <comment>Мастер салона красоты</comment>
+  </enumValues>
+  <enumValues uuid="40486669-d438-4f40-80cc-eb8eac797887">
+    <name>МенеджерОтделаПродаж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Менеджер отдела продаж</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Sales department manager</value>
+    </synonym>
+    <comment>Менеджер отдела продаж</comment>
+  </enumValues>
+  <enumValues uuid="59f6d5b6-3541-4c08-9d32-c384606c73d0">
+    <name>МенеджерОтделаСервиса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Менеджер отдела сервиса</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Service department manager</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="92d627c7-1a58-411e-8c9d-cf0fdceb3653">
+    <name>ПродавецМагазина</name>
+    <synonym>
+      <key>ru</key>
+      <value>Продавец магазина</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Store seller</value>
+    </synonym>
+    <comment>Продавец магазина</comment>
+  </enumValues>
+  <enumValues uuid="629169f5-f96b-44ae-8472-71c7641a1cd0">
+    <name>РуководительОтделаПродаж</name>
+    <synonym>
+      <key>ru</key>
+      <value>Руководитель отдела продаж</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Head of sales department</value>
+    </synonym>
+    <comment>Руководитель отдела продаж</comment>
+  </enumValues>
+  <enumValues uuid="b2bfc158-55e7-45f9-bcf3-93d952b8ded9">
+    <name>РуководительОтделаСервиса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Руководитель отдела сервиса</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Head of service department</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="c8ad2b9c-1707-4497-a460-7249804e4b99">
+    <name>СпортивныйВрач</name>
+    <synonym>
+      <key>ru</key>
+      <value>Спортивный врач</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Sports doctor</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9a824cd1-dc07-4104-966f-ba4085d1f517">
+    <name>СтаршийТренер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Старший тренер</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Senior coach</value>
+    </synonym>
+    <comment>Старший тренер</comment>
+  </enumValues>
+  <enumValues uuid="a179179c-b5fe-4331-be95-8aba23982ed2">
+    <name>Тренер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тренер</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Coach</value>
+    </synonym>
+    <comment>Тренер</comment>
+  </enumValues>
+  <enumValues uuid="15779081-d984-4f92-89a3-f8e567fb541c">
+    <name>Управляющий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Управляющий</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Manager</value>
+    </synonym>
+    <comment>Управляющий</comment>
+  </enumValues>
+  <enumValues uuid="0073e9c2-3c38-4348-8cba-63e3c02a0e88">
+    <name>Охранник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Охранник</value>
+    </synonym>
+    <comment>Охранник</comment>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9b760a5e-984c-4fbb-9f25-115529e8e094">
+  <name>СозданиеЗаявокНаИгры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Создание заявок на игры</value>
+  </synonym>
+  <methodName>CommonModule.ОбщегоНазначенияЛигаЛапты.СоздатьЗаявкиНаИгру</methodName>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

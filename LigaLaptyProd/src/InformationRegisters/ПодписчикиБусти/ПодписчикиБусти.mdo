@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="457e863d-93dd-4bd8-8a81-159b61ee9765">
+  <producedTypes>
+    <selectionType typeId="e1770ab1-9e2d-4503-a90e-2dafe209d72c" valueTypeId="26dca072-4cf5-4bde-afc5-29a8cbdcd4d8"/>
+    <listType typeId="df848e25-e193-410b-98a5-dd9bcc69419c" valueTypeId="d89c4f39-10c1-4d0a-b037-67d7f6b3e6c9"/>
+    <managerType typeId="d6590686-3ce8-4f8b-8a39-a3b028d77b97" valueTypeId="3b78f71b-5b06-494c-81af-81c148c37b0f"/>
+    <recordSetType typeId="16f70470-c0f2-4df0-a1b8-3af6c43114e7" valueTypeId="404a61c0-b181-42cf-ac5e-63f0d52cdff0"/>
+    <recordKeyType typeId="6232961e-f49a-460f-ac54-908833463d34" valueTypeId="1f512057-27a7-44f8-a11d-fae2ce0b4442"/>
+    <recordType typeId="50eea119-4693-4d14-b49a-7814a98d0af8" valueTypeId="1f6f47ef-fb25-4431-8b33-5bfe13c8a62f"/>
+    <recordManagerType typeId="404d4621-e268-4070-94fe-0db58bb1fae2" valueTypeId="5abd9586-a5d5-4442-98f8-c3678aa1e039"/>
+  </producedTypes>
+  <name>ПодписчикиБусти</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подписчики бусти</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="f0ed5952-2596-4406-bfa1-1441c98891f1">
+    <name>EmailBoosty</name>
+    <synonym>
+      <key>ru</key>
+      <value>Email boosty</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

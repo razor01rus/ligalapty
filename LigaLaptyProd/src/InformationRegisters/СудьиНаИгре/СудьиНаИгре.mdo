@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="809f54ca-328e-4704-9179-6b5ee3b2e447">
+  <producedTypes>
+    <selectionType typeId="23a846fc-3ef0-4a7a-8635-9a07f969b22b" valueTypeId="429bf281-7ba8-4536-b3dd-06e20b25ab31"/>
+    <listType typeId="76623973-dd0a-4cac-baa7-45a010335915" valueTypeId="4460bc54-8958-4204-9680-a716e2ba30bc"/>
+    <managerType typeId="bb5f4cc7-7a6d-4e25-b42e-631568c6681a" valueTypeId="4316983c-85b6-49ce-9e48-010034c25dda"/>
+    <recordSetType typeId="7a0a30d0-f790-4e41-80a5-5605cd1efab0" valueTypeId="07d78935-5aed-478d-a544-eab77e404c86"/>
+    <recordKeyType typeId="353b8cd8-43a0-42a2-90f6-5718a1c7119c" valueTypeId="5d8165d9-2004-4941-8ee8-1e887246709e"/>
+    <recordType typeId="1ecbbf85-511f-40c6-b27a-5a1c374c3a7f" valueTypeId="e4923565-e029-4dd7-8b0a-0ae6f1a7b076"/>
+    <recordManagerType typeId="16b8d447-e7f2-461c-84ac-874f85b0a749" valueTypeId="605b39b1-957a-4eb6-850e-6973b4c30a0d"/>
+  </producedTypes>
+  <name>СудьиНаИгре</name>
+  <synonym>
+    <key>ru</key>
+    <value>Судьи на игре</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="d6fffd60-2aca-40bd-bcc6-1f53a076f7e3">
+    <name>ГлавныйСудья</name>
+    <synonym>
+      <key>ru</key>
+      <value>Главный судья</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="ee0b465f-0a9a-4716-9368-6b1fb17b8bad">
+    <name>ДатаОкончанияИгры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата окончания игры</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="041bebba-b3e6-40b4-8942-ea21ce6d38b5">
+    <name>Судья</name>
+    <synonym>
+      <key>ru</key>
+      <value>Судья</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

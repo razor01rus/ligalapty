@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="23d3a431-1b30-4359-8771-9f5099a87390">
+  <name>Участники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Участники</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.Участники</picture>
+  </picture>
+  <content>Catalog.ФизическиеЛица</content>
+  <content>Catalog.Организации</content>
+  <content>Enum.СтатусыИгроковЛЛ</content>
+  <content>InformationRegister.РолиФизическихЛиц</content>
+  <content>DataProcessor.АктуализацияПодписчиковБусти</content>
+  <content>Constant.ГорячийТурнир</content>
+  <content>Document.ЗаявкаВАссоциацию</content>
+  <content>Enum.СтатусыЗаявкиВАссоциацию</content>
+  <content>InformationRegister.ФизЛицаСБессрочнойПодпиской</content>
+  <content>DataProcessor.АктуализацияЧленстваВАссоциации</content>
+</mdclass:Subsystem>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="18d374e6-b24d-4605-8eea-8d1d1206b3cb">
+  <producedTypes>
+    <selectionType typeId="a5155850-3a3e-4ce0-8832-f552b440b26c" valueTypeId="762b9627-6dd6-4cae-a927-4b9bf8e38cf2"/>
+    <listType typeId="653db756-9ba7-4bd3-9117-6f9ffd7eb79f" valueTypeId="027e7bc0-bb6b-4371-a7fc-526fc2aa310d"/>
+    <managerType typeId="bad6a6b2-2369-44ae-ab79-d713a93efa91" valueTypeId="22e62df6-fc6e-46d1-a426-587a3fa59de8"/>
+    <recordSetType typeId="fd761864-c52e-4aa6-a6b6-51178c4fec8c" valueTypeId="be0864c0-9c1b-4a05-9260-2491d5a92f2d"/>
+    <recordKeyType typeId="6c78868c-944f-49d3-b642-c231953964a5" valueTypeId="f5a9dacf-4ba9-4b42-8c47-80e14cf92541"/>
+    <recordType typeId="47c766c5-28e1-4b3c-b7fe-b0eb5529b0c1" valueTypeId="11234464-6ddb-4a01-9820-de4d04350d4b"/>
+    <recordManagerType typeId="52682670-d97a-450c-ae79-2fdc6ef93d74" valueTypeId="2595bc1b-4f00-4343-be6d-e8e90e3180fa"/>
+  </producedTypes>
+  <name>ОчередиСообщенийОбменаСМобильнымиКлиентами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очереди сообщений обмена с мобильными клиентами</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="cba5fcdc-0d7d-4fa9-a7cd-b0ea6180c13c">
+    <name>Очередь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Очередь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ОчередиСообщенийИнтегрированныхСистем</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="a2416078-5f3d-46da-8e11-8d19fe6ec864">
+    <name>МобильныйКлиент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мобильный клиент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ПользователиМобильногоПриложения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

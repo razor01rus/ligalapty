@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dd62e4b8-43b9-44ea-b531-05a66086a531">
+  <name>МП_ФормированиеИсходящегоСообщения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мобильное приложение. Формирование исходящего сообщения</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

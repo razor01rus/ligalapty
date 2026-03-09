@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eaeb9fd5-c303-4a07-9651-b417f22c4353">
+  <name>АдминистрированиеЛЛ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Администрирование ЛЛ</value>
+  </synonym>
+  <availabilityForChoice>true</availabilityForChoice>
+  <availabilityForAppearance>true</availabilityForAppearance>
+</mdclass:CommonPicture>

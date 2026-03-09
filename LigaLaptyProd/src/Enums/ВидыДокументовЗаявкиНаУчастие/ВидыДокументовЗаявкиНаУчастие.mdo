@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c88dc4ad-0007-4ba0-9aa7-e34efe8913ec">
+  <producedTypes>
+    <refType typeId="399e2310-b1e8-41da-9247-26986e0a9163" valueTypeId="514d4dc1-e852-4e71-a317-013a97df56da"/>
+    <listType typeId="777afd99-fac6-44ac-8db6-72b091b5f738" valueTypeId="64fdea52-bb46-4d14-90bd-a43c3d80cc88"/>
+    <managerType typeId="1f5ecb39-e607-47b5-a78c-c57b0b0e5b11" valueTypeId="0be0ae22-a1bc-4221-a4f3-f66ba7340a24"/>
+  </producedTypes>
+  <name>ВидыДокументовЗаявкиНаУчастие</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды документов заявки на участие</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="9e430793-fd46-4a90-ad95-af825992c268">
+    <name>ОсновнаяЗаявка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная заявка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5382b118-8d86-485a-8139-6b89e135b1e9">
+    <name>КорректировкаЗаявки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Корректировка заявки</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

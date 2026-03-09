@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a63bdbe1-776e-4f29-a602-7606a4db5451">
+  <producedTypes>
+    <selectionType typeId="d53ff42e-dbaf-4768-9a41-ff125ec873ce" valueTypeId="29eb1945-e6e8-4ed3-b4ad-23b2291facfd"/>
+    <listType typeId="425d4597-bf5e-499d-a743-7d104c4ba54a" valueTypeId="22da23cf-5745-47f2-b570-ca0a7ef1de64"/>
+    <managerType typeId="f9b9eea3-4172-4f30-91da-c8b8da3ddca8" valueTypeId="90f7ed48-55c7-47c5-8c0f-034d5efdf85e"/>
+    <recordSetType typeId="d32a3e7c-fa34-429e-9cfe-2aa3a38a5270" valueTypeId="f59c1861-2f3b-4fd6-84ab-4be749866055"/>
+    <recordKeyType typeId="95f06869-5f23-4c26-bd51-12855198911c" valueTypeId="9e0c982e-ebd1-4de1-bd30-d2e9efde3352"/>
+    <recordType typeId="e014694f-ede0-4c1b-9044-8778db6d16a8" valueTypeId="c7b13e5f-777d-407e-b32d-35965b67141e"/>
+    <recordManagerType typeId="7b8326a5-91d2-4860-8ad7-4e82f310feb9" valueTypeId="f97ccf38-326f-46ab-895e-d6a294115ddd"/>
+  </producedTypes>
+  <name>ллАнтропометрия</name>
+  <synonym>
+    <key>ru</key>
+    <value>Антропометрия</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="39e87958-e692-445e-86da-bcaea995b361">
+    <name>Рост</name>
+    <synonym>
+      <key>ru</key>
+      <value>Рост</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="cd285f6a-d86d-43da-affc-12666de62df9">
+    <name>Вес</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вес</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>4</precision>
+        <scale>1</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="fc418362-9012-4770-af87-dcd720ef513e">
+    <name>ОбхватГруди</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обхват груди</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="2319980f-a887-46cc-8a25-d4ee93f6cc91">
+    <name>ОбхватТалии</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обхват талии</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="232d4cdd-5e81-4f64-a92a-b96afea9357c">
+    <name>ФизическоеЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Физическое лицо</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

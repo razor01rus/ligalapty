@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4ea704dc-bd8f-4b0f-887a-feb7a4bc68a5">
+  <producedTypes>
+    <objectType typeId="3a4551f7-cd63-451d-86c5-c79ed039a626" valueTypeId="c7daf212-c7bd-4ba7-9629-b8a659beb841"/>
+    <refType typeId="ea04085c-a7ed-45f7-b336-88d657abe775" valueTypeId="31e32f70-5728-4fe0-a765-2b13875d85ca"/>
+    <selectionType typeId="5a148919-bee9-455c-9b66-2d154e08d9bc" valueTypeId="2ef20152-301f-451f-9a1e-9e287ac0451c"/>
+    <listType typeId="bd23c0e3-0ac7-48f8-b4ff-26409cb3e2eb" valueTypeId="6310e80b-df66-4f92-bd82-953a4eba2af8"/>
+    <managerType typeId="3bf46bde-9198-4990-a00c-958b3b51a88f" valueTypeId="40c61bfb-3e67-490c-a498-6d3ed202c93d"/>
+  </producedTypes>
+  <name>СпортивныеТурниры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Спортивные турниры</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СпортивныеТурниры.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.СпортивныеТурниры.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Спортивный турнир</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>10</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.СпортивныеТурниры.Form.ФормаЭлемента</defaultObjectForm>
+  <attributes uuid="cabc4960-366d-4e88-bf91-f3bad6633b19">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1e511c50-7445-41b2-8781-0160b561aeec">
+    <name>ПериодПроведенияОт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Период проведения от</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4577b15f-9b45-4afd-b7c4-f9447509bc48">
+    <name>ПериодПроведенияДо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Период проведения до</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ffc42cdc-c85c-4e12-a2fe-dc8ee055ab0e">
+    <name>КраткоеОписание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Краткое описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>500</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a087792b-780a-42b2-adb3-2e89738401b6">
+    <name>ГлавныйСудья</name>
+    <synonym>
+      <key>ru</key>
+      <value>Главный судья</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="79cd210c-7d77-4692-9dde-dc24fc13675e">
+    <name>ВключаетТурнирныеИгры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Включает турнирные игры</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="0829c22c-b532-4fc7-b899-20ae1154dbd8">
+    <name>ВестиЧекЛистСтаршегоСудьи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вести чек-лист старшего судьи</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="306352dd-fc89-4f56-97f2-bc1bd4ee1c2a">
+    <name>ПроверятьПодпискуБусти</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проверять подписку Boosty</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d491351e-d2c7-4103-9d61-373fd7da855d">
+    <name>ВестиСтатистику</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вести статистику</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="81c17450-c1be-4c96-a190-7f89df491cd6">
+    <producedTypes>
+      <objectType typeId="47636d7f-5ba0-4c66-b009-5648e82225a7" valueTypeId="37e3da14-b5f1-4b37-a8e9-3179b4893e3a"/>
+      <rowType typeId="8545d3a6-143e-40f6-95b0-c19b8c0e3360" valueTypeId="7d66f855-8fa3-4769-b217-2a6d8692dbb9"/>
+    </producedTypes>
+    <name>Оргкомитет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оргкомитет</value>
+    </synonym>
+    <attributes uuid="5eab2bf1-23ce-4844-9b24-c4bd21a0288c">
+      <name>ЧленОргкомитета</name>
+      <synonym>
+        <key>ru</key>
+        <value>Член оргкомитета</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ФизическиеЛица</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="245c9345-cf24-4e0e-8259-63dcfe7bba98">
+      <name>РольУчастника</name>
+      <synonym>
+        <key>ru</key>
+        <value>Роль участника</value>
+      </synonym>
+      <type>
+        <types>EnumRef.РолиУчастниковЛЛ</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <forms uuid="95017f36-a836-407e-8b09-1aefdf45f579">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

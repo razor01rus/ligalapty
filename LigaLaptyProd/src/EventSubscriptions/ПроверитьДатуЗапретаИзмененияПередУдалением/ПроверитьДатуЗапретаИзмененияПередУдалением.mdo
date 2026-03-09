@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="818eb288-7edf-4356-934e-e7fe6756cf6b">
+  <name>ПроверитьДатуЗапретаИзмененияПередУдалением</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проверить дату запрета изменения перед удалением</value>
+  </synonym>
+  <comment>БизнесПроцессОбъект, ПланВидовРасчетаОбъект, ПланСчетовОбъект, ПланВидовХарактеристикОбъект, ПланОбменаОбъект, СправочникОбъект, ЗадачаОбъект, ДокументОбъект</comment>
+  <source>
+    <types>DocumentObject.ЗаявкаНаУчастиеВТурнирах</types>
+    <types>DocumentObject.ИграЛЛ</types>
+    <types>DocumentObject.УчетСтатистикиЗаИгру</types>
+    <types>DocumentObject.ЗаявкаКомандыНаИгру</types>
+  </source>
+  <event>BeforeDelete</event>
+  <handler>CommonModule.ДатыЗапретаИзменения.ПроверитьДатуЗапретаИзмененияПередУдалением</handler>
+</mdclass:EventSubscription>

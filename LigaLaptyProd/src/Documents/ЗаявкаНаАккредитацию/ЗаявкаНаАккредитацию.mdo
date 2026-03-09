@@ -1,0 +1,1231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fb94b72a-4be0-4dd7-93da-58b772e1e302">
+  <producedTypes>
+    <objectType typeId="a8ac2951-0917-4795-985f-bc3a9d6d55d6" valueTypeId="2fc20dc4-136d-4cb7-b7cf-9ced7c2e3803"/>
+    <refType typeId="707d57a4-0664-4fed-a2af-e18e7499b81e" valueTypeId="628efdb1-5603-4ded-9405-52482c6e1a43"/>
+    <selectionType typeId="240870b9-a092-4f98-b49f-e346487892f0" valueTypeId="a33ad710-6537-46d9-a4e5-668c0bf87cff"/>
+    <listType typeId="0ea44933-1ea3-47d1-bbaf-d23d99e4e8d5" valueTypeId="6ed13bf1-8b0e-473d-a9ae-3827f5a9a3dd"/>
+    <managerType typeId="6ca58617-ab51-4ccc-b892-ad76d27c774f" valueTypeId="d98bd615-3ada-460e-91d4-bbcbc37e81a0"/>
+  </producedTypes>
+  <name>ЗаявкаНаАккредитацию</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заявка на аккредитацию</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ЗаявкаНаАккредитацию.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ЗаявкаНаАккредитацию.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.ЗаявкаНаАккредитацию.Form.ФормаСписка</defaultListForm>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="42af9c44-73aa-4efd-85ac-6e1ec9541ad6">
+    <name>СпортивныйТурнир</name>
+    <synonym>
+      <key>ru</key>
+      <value>Спортивный турнир</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СпортивныеТурниры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d687c324-f078-4abd-87d4-6a9f761d40d9">
+    <name>Команда</name>
+    <synonym>
+      <key>ru</key>
+      <value>Команда</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыЛЛ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e6c52fb3-7fdc-4693-83bf-4a2368fd23a9">
+    <name>Регион</name>
+    <synonym>
+      <key>ru</key>
+      <value>Регион</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3ccd3ea5-9323-4eda-b901-1a6d8863566d">
+    <name>ФактическийАдрес</name>
+    <synonym>
+      <key>ru</key>
+      <value>Фактический адрес</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e073c5e8-3944-45e6-a2f5-2b475b5ca0a9">
+    <name>ЮридическоеЛицоКоманды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Юридическое лицо команды</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d3da660c-8bcd-4074-b76b-201a174d3248">
+    <name>ФинансируетсяЧерезЮрЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Финансируется через юр лицо</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b96b3ddc-f65b-47ac-aae2-605cb33daa48">
+    <name>ЦветКоманды1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цвет команды1</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cec48638-045e-4f98-9a76-2fe57eb53d17">
+    <name>ЦветКоманды2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цвет команды2</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="67791e7e-dfb3-459c-ab13-c33c45bd91c3">
+    <name>ЦветКоманды3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цвет команды3</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2771b2d9-0588-4c55-8f0f-46bd7cfc33e9">
+    <name>ЦветКоманды4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цвет команды4</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a93c803d-22d9-45d3-97e4-9e5d3226fd6c">
+    <name>НаименованиеРегиональнойФедерации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наименование региональной федерации</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c712529a-b337-4667-89df-756d8f8d1e9d">
+    <name>ИмеетсяАтрибутика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имеется атрибутика</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="046886bd-c4aa-4485-8af7-cecdba3d6824">
+    <name>КомментарийКАтрибутике</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий к атрибутике</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>300</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a8802d8e-2d69-4391-bbf0-cdb679009445">
+    <name>ИмеетсяФлаг</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имеется флаг</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="713ff231-f606-4505-9d45-31524c683f09">
+    <name>ИмеетсяВымпел</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имеется вымпел</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7939c2f2-a437-4b90-9fa5-94cdca25f950">
+    <name>Тренер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тренер</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a065ff92-4675-42bb-92f8-a9baa1c1ae1e">
+    <name>Капитан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Капитан</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ac690260-5e4d-477c-86f3-7cde22959a45">
+    <name>ТелефонТренера</name>
+    <synonym>
+      <key>ru</key>
+      <value>Телефон тренера</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="69ea5b4d-97af-43f3-953b-bda19f012a44">
+    <name>ПочтаТренера</name>
+    <synonym>
+      <key>ru</key>
+      <value>Почта тренера</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a56a8805-840d-417f-bafa-a32da2ee7684">
+    <name>ТелефонКапитана</name>
+    <synonym>
+      <key>ru</key>
+      <value>Телефон капитана</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3cd78003-42ea-4b9a-ab6c-51c86d045be3">
+    <name>ПочтаКапитана</name>
+    <synonym>
+      <key>ru</key>
+      <value>Почта капитана</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="4e36fc85-4ed2-4afa-9d68-06625ea11d3e">
+    <name>НаименованиеРегиональногоСпонсора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наименование регионального спонсора</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3d6422f9-aee0-4dfb-a520-d4a1a8239f9b">
+    <name>КомментарийКРегиональномуСпонсору</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий к региональному спонсору</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>300</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="871ec0ce-0659-4ef6-a829-61a49b4f80f9">
+    <name>СсылкаНаГруппуVK</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ссылка на группу VK</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="8b6155da-f999-4895-9c54-393791c67070">
+    <name>КоличествоПодписчиковVK</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество подписчиков VK</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ed62bc7c-2910-478d-827a-010abad5be6c">
+    <name>СсылкаНаГруппуTelegram</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ссылка на группу telegram</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f4e5b973-c29c-4035-be44-e4c0d0d2704d">
+    <name>КоличествоПодписчиковTelegram</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество подписчиков telegram</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="8aa83970-f261-4a3d-9b2f-352143888637">
+    <name>АдресСайтаКоманды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адрес сайта команды</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="607f5d43-eb5b-49f4-9ceb-1024043069e2">
+    <name>КомментарийКСайтуКоманды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий к сайту команды</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>300</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ad997c5a-63f1-40a6-a5b0-ac1c8ab9b65f">
+    <name>СсылкаНаФотоальбомКоманды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ссылка на фотоальбом команды</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ee58a2f7-92c4-4d68-ae79-381086a1ed8e">
+    <name>НаименованиеСтадиона</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наименование стадиона</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ecbf2212-ba1f-40ba-b1c5-09006a256cfd">
+    <name>ФактическийАдресСтадиона</name>
+    <synonym>
+      <key>ru</key>
+      <value>Фактический адрес стадиона</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="52f4fd2c-d565-4f2c-a477-366eab766048">
+    <name>НаличиеРаздевалок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наличие раздевалок</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5cca7cd1-902c-422e-a322-1189ff5a7d25">
+    <name>НаличиеДушевых</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наличие душевых</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5066aee3-7a92-4e94-ae29-4b0066a738e0">
+    <name>ПроведениеДомашнихМатчей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проведение домашних матчей</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <editFormat>
+      <key>ru</key>
+      <value>БЛ='Не подтверждаю'; БИ=Подтверждаю</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ab9098e6-9d53-456c-9bba-cf07d8f7c16e">
+    <name>ВедениеСообществаВVK</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ведение сообщества ВVK</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <editFormat>
+      <key>ru</key>
+      <value>БЛ='Не подтверждаю'; БИ=Подтверждаю</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e84abd0d-49c4-4175-8fbf-b905e796330a">
+    <name>ФормированиеСтатусаКлуба</name>
+    <synonym>
+      <key>ru</key>
+      <value>Формирование статуса клуба</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <editFormat>
+      <key>ru</key>
+      <value>БЛ='Не подтверждаю'; БИ=Подтверждаю</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cf1d0d2c-3eb1-47d9-a608-2d6c5c0140e8">
+    <name>ПроведениеМатчейВЭкипровкеLAP</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проведение матчей в экипровке LAP</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <editFormat>
+      <key>ru</key>
+      <value>БЛ='Не подтверждаю'; БИ=Подтверждаю</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="8a395a10-8e0b-459f-8ac1-ae289aae900b">
+    <name>ПроведениеМатчейМячомИБитойLAP</name>
+    <synonym>
+      <key>ru</key>
+      <value>Проведение матчей мячом и битой LAP</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <editFormat>
+      <key>ru</key>
+      <value>БЛ='Не подтверждаю'; БИ=Подтверждаю</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b55da1e1-a14b-43d4-8a52-b228bc27bd4d">
+    <name>НаличиеУВсехИгроковПодписки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наличие у всех игроков подписки</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <editFormat>
+      <key>ru</key>
+      <value>БЛ='Не подтверждаю'; БИ=Подтверждаю</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a6aa0c62-ce21-445c-b1a6-5490fa0d76ed">
+    <name>ОрганизацияПослематчевыхМероприятий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация послематчевых мероприятий</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <editFormat>
+      <key>ru</key>
+      <value>БЛ='Не подтверждаю'; БИ=Подтверждаю</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7837551e-1a28-497c-8dce-28fe3606055b">
+    <name>ОрганизацияОбучающихМероприятий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация обучающих мероприятий</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <editFormat>
+      <key>ru</key>
+      <value>БЛ='Не подтверждаю'; БИ=Подтверждаю</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b1a7d6ab-9e5d-4dae-8ff4-295191d7444d">
+    <name>НаличиеДетскойКоманды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наличие детской команды</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <editFormat>
+      <key>ru</key>
+      <value>БЛ='Не подтверждаю'; БИ=Подтверждаю</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9a5e250b-38b1-4cd5-9c8f-649b0d0b74f9">
+    <name>ОбеспечениеСтатистами</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обеспечение статистами</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <editFormat>
+      <key>ru</key>
+      <value>БЛ='Не подтверждаю'; БИ=Подтверждаю</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="8583caeb-a04c-4f5f-9cb2-b1813799461b">
+    <name>ОбеспечениеЖурналистами</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обеспечение журналистами</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <editFormat>
+      <key>ru</key>
+      <value>БЛ='Не подтверждаю'; БИ=Подтверждаю</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7f9b1cf1-cb9c-4c34-af91-7c3acaedc934">
+    <name>КоличествоНовичков</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество новичков</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="bfb2b140-998c-40c8-a237-05de06bea622">
+    <name>ДатаПроведенияМастерКлассовНачало</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата проведения мастер классов начало</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e107ecc4-62b9-4ad7-a059-7d1205a57dd3">
+    <name>ДатаПроведенияМастерКлассовКонец</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата проведения мастер классов конец</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="eacf1178-299d-4909-b3d3-f90a9162b737">
+    <name>ФотоМастерКласов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Фото мастер класов</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9ad0cf45-7023-4a28-bce0-97654ec2e7fe">
+    <name>ГодПланирования</name>
+    <synonym>
+      <key>ru</key>
+      <value>Год планирования</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>4</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a1b18c33-8145-482e-a27f-eb61caa44f79">
+    <name>ФайлКартинкиЛогоКоманды</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл картинки лого команды</value>
+    </synonym>
+    <synonym>
+      <key>en</key>
+      <value>Picture file</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.КомандыЛЛПрисоединенныеФайлы</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Ссылка на файл фото клиента</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Link на file aphoto client</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="57956165-1107-46e0-b226-412b79ba5436">
+    <name>ФайлКартинкиФактическийАдресСтадиона</name>
+    <synonym>
+      <key>en</key>
+      <value>Picture file</value>
+    </synonym>
+    <synonym>
+      <key>ru</key>
+      <value>Файл картинки фактический адрес стадиона</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЗаявкаНаАккредитациюПрисоединенныеФайлы</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Ссылка на файл фото клиента</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Link на file aphoto client</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameterLinks>
+      <name>Отбор.ВладелецФайла</name>
+      <field>Document.ЗаявкаНаАккредитацию.StandardAttribute.Ref</field>
+    </choiceParameterLinks>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="32caf269-8d55-420e-a3d7-77add84af757">
+    <name>ФайлКартинкиНаличиеРаздевалок</name>
+    <synonym>
+      <key>en</key>
+      <value>Picture file</value>
+    </synonym>
+    <synonym>
+      <key>ru</key>
+      <value>Файл картинки наличие раздевалок</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЗаявкаНаАккредитациюПрисоединенныеФайлы</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Ссылка на файл фото клиента</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Link на file aphoto client</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameterLinks>
+      <name>Отбор.ВладелецФайла</name>
+      <field>Document.ЗаявкаНаАккредитацию.StandardAttribute.Ref</field>
+    </choiceParameterLinks>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="640b2930-3a98-4f6d-9a41-8775eeea4249">
+    <name>ФайлКартинкиНаличиеДушевых</name>
+    <synonym>
+      <key>en</key>
+      <value>Picture file</value>
+    </synonym>
+    <synonym>
+      <key>ru</key>
+      <value>Файл картинки наличие душевых</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЗаявкаНаАккредитациюПрисоединенныеФайлы</types>
+    </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Ссылка на файл фото клиента</value>
+    </toolTip>
+    <toolTip>
+      <key>en</key>
+      <value>Link на file aphoto client</value>
+    </toolTip>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameterLinks>
+      <name>Отбор.ВладелецФайла</name>
+      <field>Document.ЗаявкаНаАккредитацию.StandardAttribute.Ref</field>
+    </choiceParameterLinks>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="03f1eab8-f0a9-4ee9-ad26-e12b80bba00a">
+    <name>Руководитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Руководитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="22ccfb24-fb09-4e98-8a19-8d9a8e96aa40">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="7f03c7f7-9adc-4563-8c01-700a8b25b712">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="32ad61f2-0e8a-439e-aed6-1faa5c573b1a">
+    <producedTypes>
+      <objectType typeId="4ab231b0-5ea2-45eb-9688-92d790b2ed89" valueTypeId="c36b7ae2-6a9e-4c02-aab7-b15c11d6e66c"/>
+      <rowType typeId="d23c9f6f-1e2f-49e1-84c7-1730a917da4d" valueTypeId="0f9aa0c3-87d7-4f9a-ae3a-835031f78928"/>
+    </producedTypes>
+    <name>ШтатныеСтатисты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Штатные статисты</value>
+    </synonym>
+    <attributes uuid="dc802c0f-4223-45e8-b776-f39974096503">
+      <name>Статист</name>
+      <synonym>
+        <key>ru</key>
+        <value>Статист</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ФизическиеЛица</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="60269ef6-710a-406c-abcc-7556ed844259">
+      <name>Телефон</name>
+      <synonym>
+        <key>ru</key>
+        <value>Телефон</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>20</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="2b98c512-f758-4ac7-9c7b-9ba012bd0618">
+      <name>Почта</name>
+      <synonym>
+        <key>ru</key>
+        <value>Почта</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>150</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="25f62f9f-f009-4a0c-a3b2-79a2835d3756">
+    <producedTypes>
+      <objectType typeId="bae7e693-6f09-49b1-b825-622ffea36be8" valueTypeId="c0a6719c-56c0-4edf-88a7-e1e6a9bd56be"/>
+      <rowType typeId="1c33410c-63d9-477b-97a0-85c84e96691d" valueTypeId="a6988db8-575a-4067-9f09-453e90c45246"/>
+    </producedTypes>
+    <name>ШтатныеЖурналисты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Штатные журналисты</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="2cad53f5-f764-4aac-8bf7-df3829c2f1bf">
+      <name>Журналист</name>
+      <synonym>
+        <key>ru</key>
+        <value>Журналист</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ФизическиеЛица</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="b0fd1e05-3e3f-4f17-9126-e7a2b698ef57">
+      <name>Телефон</name>
+      <synonym>
+        <key>ru</key>
+        <value>Телефон</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>20</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="f2795f81-6a93-40a6-8031-3dfc5137e885">
+      <name>Почта</name>
+      <synonym>
+        <key>ru</key>
+        <value>Почта</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>150</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="a6f99b48-d33b-4c72-9271-4d96764526c5">
+    <producedTypes>
+      <objectType typeId="0ac8ec40-6977-469d-a095-ae50326e7096" valueTypeId="1d95c88e-b3f5-4238-991d-d7813eea2af6"/>
+      <rowType typeId="93595682-a44e-46d9-bf82-188708ce3a82" valueTypeId="7ca157ad-e912-4655-b9c5-2c253ced4b0a"/>
+    </producedTypes>
+    <name>Мероприятия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мероприятия</value>
+    </synonym>
+    <attributes uuid="16b56f1d-4f3b-4b66-bf43-e9414a0a39fb">
+      <name>Мероприятие</name>
+      <synonym>
+        <key>ru</key>
+        <value>Мероприятие</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <templates uuid="f600ff9b-786c-4fbb-95d3-1b758bba1dde">
+    <name>ПФ_MXL_ЗаявкаНаАккредитацию</name>
+    <synonym>
+      <key>ru</key>
+      <value>ПФ MXL заявка на аккредитацию</value>
+    </synonym>
+  </templates>
+</mdclass:Document>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="98d893af-6631-4af1-916f-ecc51cd80185">
+  <producedTypes>
+    <objectType typeId="7a9326b4-c722-4056-b10e-0f4cf2fdea2a" valueTypeId="dcbc1ae3-1f44-48df-8075-e3ecad388376"/>
+    <refType typeId="9ff443fe-b497-485e-a3fa-636d6149ef18" valueTypeId="33ca6a15-829c-4637-80ad-2bac532c1a65"/>
+    <selectionType typeId="6e114644-747e-4735-a9b5-02e9e6f2538c" valueTypeId="162edb15-29e7-45a9-9c30-79b8a098d075"/>
+    <listType typeId="99ccdef0-a7ae-41c7-88e1-4128ddf35493" valueTypeId="93bface4-02e1-4d21-a732-49553b027da2"/>
+    <managerType typeId="50a2d65a-ea2e-486b-a94a-26f6bb736778" valueTypeId="6641e9f1-0ae0-45b7-a539-0bfe0c296cf5"/>
+  </producedTypes>
+  <name>ЗаявкаВАссоциацию</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заявка в ассоциацию</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ЗаявкаВАссоциацию.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ЗаявкаВАссоциацию.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.ЗаявкаВАссоциацию.Form.ФормаСписка</defaultListForm>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="9bec3b6e-b556-4fe5-9ba0-3d090f185bef">
+    <name>ФизическоеЛицо</name>
+    <synonym>
+      <key>ru</key>
+      <value>Физическое лицо</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="3daa8ae9-d6ba-450a-a224-595d4ae07c97">
+    <name>Статус</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статус</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СтатусыЗаявкиВАссоциацию</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="fffdba3b-abe6-4c8e-967f-72b49ce6ce10">
+    <name>УровеньЧленства</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уровень членства</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="af22bf49-fce9-492b-8999-3b4c65136c14">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="574770b3-e30f-42f6-87ea-9490f686a395">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="fb203a44-1e8f-45cb-acdd-0e9be770f221">
+    <name>Сертификат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сертификат</value>
+    </synonym>
+  </templates>
+</mdclass:Document>

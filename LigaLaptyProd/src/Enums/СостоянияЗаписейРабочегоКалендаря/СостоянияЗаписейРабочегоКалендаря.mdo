@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b7158736-1ef4-44fc-8d1f-c9e196fb75c4">
+  <producedTypes>
+    <refType typeId="d1f78f4f-6ada-4892-b831-5ff8e6c43a37" valueTypeId="d72909f6-690c-41f2-abdd-a509a61d670d"/>
+    <listType typeId="12789cd0-1f02-47c0-9f7a-94452bdf527e" valueTypeId="c9014b48-dce9-441b-91a8-e3b4288573e7"/>
+    <managerType typeId="1d59b395-4cf9-4b73-adf3-62c417609607" valueTypeId="8fa0cfe4-f8cf-47e0-b4a4-170510b9f462"/>
+  </producedTypes>
+  <name>СостоянияЗаписейРабочегоКалендаря</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния записей рабочего календаря</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d29d3ee7-dd45-42df-8914-3a1a114e58ad">
+    <name>Принято</name>
+    <synonym>
+      <key>ru</key>
+      <value>Принято</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="53ebe05c-2f64-4094-9385-e6cd33e5cc74">
+    <name>ПодВопросом</name>
+    <synonym>
+      <key>ru</key>
+      <value>Под вопросом</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d8fb3c9b-32b5-4e00-878b-37aac25dcdc7">
+    <name>Отклонено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отклонено</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

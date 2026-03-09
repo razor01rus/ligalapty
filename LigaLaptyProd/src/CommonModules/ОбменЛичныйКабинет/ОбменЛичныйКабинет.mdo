@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="49f8ea18-73ef-4119-b140-dc9ed4a57df8">
+  <name>ОбменЛичныйКабинет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обмен личный кабинет</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+</mdclass:CommonModule>

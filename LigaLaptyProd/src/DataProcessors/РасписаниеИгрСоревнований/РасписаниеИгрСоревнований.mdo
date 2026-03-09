@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="70a87e7f-1c79-4784-9962-57e1fda78698">
+  <producedTypes>
+    <objectType typeId="932ad34e-3310-48ea-be86-e19d54427618" valueTypeId="5bc5d11c-a383-48fa-8e80-09987612debf"/>
+    <managerType typeId="213960ab-71be-4db3-a191-6f628f212f35" valueTypeId="06cae508-60b9-4b8b-be53-8dae2b51c4ba"/>
+  </producedTypes>
+  <name>РасписаниеИгрСоревнований</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расписание игр соревнований</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.РасписаниеИгрСоревнований.Form.Форма</defaultForm>
+  <forms uuid="7cd75421-8bcd-4639-a5bc-8672ee8fa49f">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="d02a4dde-1fb5-42ac-b50f-725209118b29">
+    <name>Макет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет</value>
+    </synonym>
+  </templates>
+</mdclass:DataProcessor>

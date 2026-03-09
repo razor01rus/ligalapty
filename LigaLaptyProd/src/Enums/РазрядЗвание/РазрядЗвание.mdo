@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e6e4ad56-e4a0-49c1-8303-023d17f03f29">
+  <producedTypes>
+    <refType typeId="6845ff6b-c514-4828-9649-00c2718b02c8" valueTypeId="e1c78db2-8276-4484-905d-0685e4704b8a"/>
+    <listType typeId="172d4f52-27c4-49b8-86c6-33485cd9c285" valueTypeId="bbed6a5a-439e-445b-a637-5757e835b467"/>
+    <managerType typeId="315f2849-854f-44cc-be9d-52578904e831" valueTypeId="44186a19-f38d-4e00-994c-1ab5bbe04ca4"/>
+  </producedTypes>
+  <name>РазрядЗвание</name>
+  <synonym>
+    <key>ru</key>
+    <value>Разряд звание</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="ebe97b3c-67c0-42f2-ae2e-07c0cd7ba967">
+    <name>МС</name>
+    <synonym>
+      <key>ru</key>
+      <value>МС</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="13a21896-3dd0-4cee-8631-d60619421b84">
+    <name>КМС</name>
+    <synonym>
+      <key>ru</key>
+      <value>КМС</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a97decff-cede-49ad-934c-b7165610cbed">
+    <name>ПервыйВзрослый</name>
+    <synonym>
+      <key>ru</key>
+      <value>1 взрослый</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8959db7c-8e87-4df1-bd76-d9f888e76e9a">
+    <name>ВторойВзрослый</name>
+    <synonym>
+      <key>ru</key>
+      <value>2 взрослый</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="61ca2371-aa50-41d4-8c2a-a58753160491">
+    <name>ТретийВзрослый</name>
+    <synonym>
+      <key>ru</key>
+      <value>3 взрослый</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a6dc2f14-f6ae-4d75-b101-647c8a311604">
+    <name>ПервыйЮношеский</name>
+    <synonym>
+      <key>ru</key>
+      <value>1 юношеский</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a12639cd-c369-45ce-8e85-2d1e148e9372">
+    <name>ВторойЮношеский</name>
+    <synonym>
+      <key>ru</key>
+      <value>2 юношеский</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bc0f6ecf-c38f-48df-92f1-0e371ccda989">
+    <name>ТретийЮношеский</name>
+    <synonym>
+      <key>ru</key>
+      <value>3 юношеский</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b9ca0cea-0d8f-44e9-8e9d-4aa8b1f32a88">
+  <name>СпортивныеТурниры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Спортивные турниры</value>
+  </synonym>
+  <availabilityForChoice>true</availabilityForChoice>
+  <availabilityForAppearance>true</availabilityForAppearance>
+</mdclass:CommonPicture>
