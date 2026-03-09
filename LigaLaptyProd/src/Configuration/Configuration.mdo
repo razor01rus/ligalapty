@@ -2510,6 +2510,7 @@
   <enums>Enum.ЭлементыРабочегоКалендаря</enums>
   <enums>Enum.ЮридическоеФизическоеЛицо</enums>
   <enums>Enum.ЮрФизЛицо</enums>
+  <enums>Enum.ллПозицииИгроковНаПоле</enums>
   <reports>Report.АнализВерсийОбъектов</reports>
   <reports>Report.АнализЖурналаРегистрации</reports>
   <reports>Report.АнализОпроса</reports>

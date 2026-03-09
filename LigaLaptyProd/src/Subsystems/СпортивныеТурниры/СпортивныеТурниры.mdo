@@ -42,4 +42,5 @@
   <content>CommonPicture.НеобходимоеКоличество</content>
   <content>InformationRegister.ЧекЛист</content>
   <content>Report.ПроверкаАктивнойПодписки</content>
+  <content>Enum.ллПозицииИгроковНаПоле</content>
 </mdclass:Subsystem>

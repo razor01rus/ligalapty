@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="73a88a4f-d578-40ce-9cf7-0aeaa0972d9a">
+  <producedTypes>
+    <refType typeId="5667483f-179d-49e9-8297-39b1514a69f8" valueTypeId="7b7e3565-927d-4b72-b8f7-5c680ca1ec2d"/>
+    <listType typeId="7e3f8562-a10a-4fa7-aa13-82ed83d0df71" valueTypeId="c9f448b1-e043-4b95-a1a0-4c7ee0f05090"/>
+    <managerType typeId="3aa0f4c8-b3c9-4ddd-9160-a41d5f7cf3d0" valueTypeId="b84cae93-8269-4708-9547-e972a9790e39"/>
+  </producedTypes>
+  <name>ллПозицииИгроковНаПоле</name>
+  <synonym>
+    <key>ru</key>
+    <value>Позиции игроков на поле</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="cb65dd88-cebd-4436-87a6-a8489ddc19a6">
+    <name>ПереднийУгол</name>
+    <synonym>
+      <key>ru</key>
+      <value>Передний угол</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="23da4a3d-3feb-45d9-9e3b-fcdb199106ee">
+    <name>ПереднийЦентр</name>
+    <synonym>
+      <key>ru</key>
+      <value>Передний центр</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="97f1a0bf-6030-49e1-8e80-b3d991e08e0a">
+    <name>ЗаднийУгол</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задний угол</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="cda7ea86-2688-41ec-957b-2305108eef67">
+    <name>ЗаднийЦентр</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задний центр</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2a530b8f-a515-4177-999b-fa5eecc5aae2">
+    <name>Бьющий1</name>
+    <synonym>
+      <key>ru</key>
+      <value>1-й бьющий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="afcdd8aa-a244-4ccd-9c1e-53890c95992b">
+    <name>Бьющий2</name>
+    <synonym>
+      <key>ru</key>
+      <value>2-й бьющий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="98719bb9-f089-4a2d-88d2-4a338108e08d">
+    <name>Бьющий3</name>
+    <synonym>
+      <key>ru</key>
+      <value>3-й бьющий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6eade922-1269-4f0e-98f9-c463ddf3a6f3">
+    <name>Бьющий4</name>
+    <synonym>
+      <key>ru</key>
+      <value>4-й бьющий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="dd86b41f-dc3a-4d33-95d7-75fb3dc17310">
+    <name>Бьющий5</name>
+    <synonym>
+      <key>ru</key>
+      <value>5-й бьющий</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ead98669-779a-444b-8a3e-881015a2a1a3">
+    <name>Бьющий6</name>
+    <synonym>
+      <key>ru</key>
+      <value>6-й бьющий</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
